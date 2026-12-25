@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Flyers Quest" />
+  <meta name="theme-color" content="#2484F5" />
+  <title>Flyers Quest Online — Đảo Kho Báu A2 (iPad 10)</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+  <link rel="icon" type="image/png" href="./icon-192.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app">
+    <div class="sky-clouds" aria-hidden="true">
+      <div class="cloud c1"></div>
+      <div class="cloud c2"></div>
+      <div class="cloud c3"></div>
+    </div>
+    <canvas id="confetti-canvas"></canvas>
+
+    <div class="container">
+      <!-- TOP BAR -->
+      <header class="topbar">
+        <button class="profile-pill" id="btn-open-profile" type="button" title="Đổi tên và nhân vật">
+          <span class="avatar-circle" id="top-avatar">🦉</span>
+          <span class="profile-meta">
+            <span class="profile-name" id="top-name">Sâu</span><br />
+            <span class="profile-rank" id="top-rank">Lv.1 · Tân Binh Flyers</span>
+          </span>
+        </button>
+
+        <div class="stats-strip">
+          <button class="sync-pill" id="btn-open-databank" type="button" title="Quản lý & cập nhật ngân hàng câu hỏi">
+            <span id="sync-dot">🟢</span>
+            <span id="sync-label">72 câu · v1.0.0</span>
+          </button>
+          <div class="stat-chip stars" title="Tổng số sao">⭐ <span id="top-stars">0</span></div>
+          <div class="stat-chip streak" title="Chuỗi trả lời đúng liên tiếp">🔥 <span id="top-streak">0</span></div>
+          <div class="stat-chip xp" title="Điểm kinh nghiệm">⚡ <span id="top-xp">0</span> XP</div>
+
+          <button class="icon-btn" id="btn-open-mistakes" type="button" title="Sổ tay câu sai">
+            📓
+            <span class="badge-dot" id="mistake-badge" style="display:none">0</span>
+          </button>
+          <button class="icon-btn" id="btn-open-stickers" type="button" title="Bộ sưu tập huy hiệu">🏆</button>
+          <button class="icon-btn" id="btn-open-parent" type="button" title="Góc phụ huynh">📊</button>
+          <button class="icon-btn" id="btn-toggle-sound" type="button" title="Bật/tắt âm thanh">🔊</button>
+        </div>
+      </header>
+
+      <!-- ================= HOME SCREEN ================= -->
+      <section id="screen-home" class="screen active">
+        <div class="hero-card">
+          <div class="owl-box">
+            <svg class="owl-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cú Pip">
+              <g class="owl-bob">
+                <ellipse cx="47" cy="103" rx="9" ry="5" fill="#F59E0B" />
+                <ellipse cx="73" cy="103" rx="9" ry="5" fill="#F59E0B" />
+                <ellipse cx="60" cy="66" rx="34" ry="37" fill="#5B86E5" />
+                <ellipse cx="60" cy="76" rx="22" ry="23" fill="#FFF7E4" />
+                <path d="M51 74 Q54 78 57 74 M63 74 Q66 78 69 74 M57 83 Q60 87 63 83" stroke="#E5C890" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                <g class="owl-wing-wave">
+                  <ellipse cx="25" cy="67" rx="11" ry="21" transform="rotate(14 25 67)" fill="#3F6BD4" />
+                </g>
+                <ellipse cx="95" cy="67" rx="11" ry="21" transform="rotate(-14 95 67)" fill="#3F6BD4" />
+                <path d="M36 36 L29 20 L48 30 Z" fill="#3F6BD4" />
+                <path d="M84 36 L91 20 L72 30 Z" fill="#3F6BD4" />
+                <ellipse cx="60" cy="30" rx="28" ry="6" fill="#D99430" />
+                <path d="M40 30 Q43 12 60 12 Q77 12 80 30 Z" fill="#F6B94E" />
+                <rect x="40" y="24" width="40" height="5" rx="2" fill="#22B45E" />
+                <circle cx="46" cy="49" r="13" fill="#FFFFFF" />
+                <circle cx="74" cy="49" r="13" fill="#FFFFFF" />
+                <g class="owl-eye-blink">
+                  <circle cx="47" cy="50" r="6.5" fill="#1E293B" />
+                  <circle cx="73" cy="50" r="6.5" fill="#1E293B" />
+                  <circle cx="49" cy="47.5" r="2.2" fill="#FFFFFF" />
+                  <circle cx="75" cy="47.5" r="2.2" fill="#FFFFFF" />
+                </g>
+                <path d="M55 56 L65 56 L60 66 Z" fill="#F59E0B" />
+                <ellipse cx="36" cy="59" rx="5" ry="3" fill="#F9A8D4" opacity="0.65"/>
+                <ellipse cx="84" cy="59" rx="5" ry="3" fill="#F9A8D4" opacity="0.65"/>
+                <path d="M38 66 Q60 74 82 66 L80 73 Q60 80 40 73 Z" fill="#EF4444" />
+                <path d="M72 71 L78 88 L68 85 L65 73 Z" fill="#EF4444" />
+              </g>
+            </svg>
+          </div>
+          <div>
+            <div class="hero-eyebrow">CAMBRIDGE A2 FLYERS · ONLINE PWA CHO iPAD 10</div>
+            <h1 class="hero-title" id="hero-greeting">Chào Sâu! Sẵn sàng chinh phục Flyers chưa?</h1>
+            <p class="hero-desc">
+              Bản <strong>Online PWA</strong> tự động đồng bộ câu hỏi mới khi có Wi-Fi, chạy offline mượt mà trên iPadOS 26.6 và cho phép phụ huynh <strong>cập nhật ngân hàng đề thủ công</strong> bất cứ lúc nào!
+            </p>
+            <div class="xp-track-wrap">
+              <div class="xp-track"><div class="xp-fill" id="home-xp-fill"></div></div>
+              <span class="xp-label" id="home-xp-label">0 / 120 XP</span>
+            </div>
+            <div class="hero-actions">
+              <button class="btn btn-sun" id="btn-start-boss" type="button">🚀 Thử thách Tổng hợp (10 câu)</button>
+              <button class="btn btn-coral" id="btn-start-review" type="button" style="display:none">📓 Ôn câu hay sai (<span id="review-btn-count">0</span>)</button>
+              <button class="btn btn-blue btn-sm" id="btn-hero-databank" type="button">🗄️ Ngân hàng đề &amp; Auto-Update</button>
+              <button class="btn btn-white btn-sm" id="btn-open-ipad" type="button">📱 Cài lên iPad 10</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-head">
+          <h2 class="section-title">🗺️ 6 Hòn Đảo Luyện Thi Flyers</h2>
+          <span class="section-sub" id="total-bank-label">72 câu hỏi · Giải thích chi tiết</span>
+        </div>
+
+        <div class="island-grid" id="island-grid"></div>
+
+        <div class="bottom-shelf">
+          <div class="shelf-card">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+              <strong style="font-size:16px;font-weight:900;">🏆 Kho Huy Hiệu Khám Phá</strong>
+              <button class="btn btn-white btn-sm" id="btn-all-stickers" type="button">Xem tất cả</button>
+            </div>
+            <div class="sticker-row" id="home-sticker-preview"></div>
+          </div>
+
+          <div class="shelf-card">
+            <strong style="font-size:16px;font-weight:900;">⚙️ Chế độ chơi trên iPad</strong>
+            <div class="mode-switch-row">
+              <div>
+                <div style="font-size:14px;font-weight:800;">Số câu mỗi lượt</div>
+                <div style="font-size:12px;color:var(--muted);font-weight:700;">Vừa sức để bé đọc kỹ giải thích</div>
+              </div>
+              <div style="display:flex;gap:6px;">
+                <button class="btn btn-sm btn-white round-len-btn" data-len="6" type="button">6</button>
+                <button class="btn btn-sm btn-white round-len-btn" data-len="8" type="button">8</button>
+                <button class="btn btn-sm btn-white round-len-btn" data-len="10" type="button">10</button>
+              </div>
+            </div>
+            <div class="mode-switch-row">
+              <div>
+                <div style="font-size:14px;font-weight:800;">Tốc độ giọng đọc Anh-Anh</div>
+                <div style="font-size:12px;color:var(--muted);font-weight:700;">Chuẩn Cambridge trên Safari iPadOS</div>
+              </div>
+              <div style="display:flex;gap:6px;">
+                <button class="btn btn-sm btn-white speed-btn" data-speed="0.8" type="button">🐢 Chậm</button>
+                <button class="btn btn-sm btn-white speed-btn" data-speed="0.96" type="button">🐇 Vừa</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PLAY SCREEN ================= -->
+      <section id="screen-play" class="screen">
+        <div class="play-header">
+          <button class="btn btn-white btn-sm" id="btn-back-home" type="button">← Bản đồ</button>
+          <div class="progress-wrap">
+            <span class="progress-text" id="play-island-title">Đảo Từ Vựng</span>
+            <div class="progress-bar"><div class="progress-fill" id="play-progress-fill"></div></div>
+            <span class="progress-text" id="play-progress-count">1 / 6</span>
+          </div>
+          <div class="hearts-pill" id="play-hearts" style="display:none">❤️❤️❤️</div>
+          <div class="stat-chip stars">⭐ <span id="play-round-stars">0</span></div>
+        </div>
+
+        <div class="play-layout" id="play-layout">
+          <div class="question-card">
+            <div class="q-meta-row">
+              <div class="q-badges">
+                <span class="pill pill-skill" id="q-skill-pill">Từ vựng</span>
+                <span class="pill pill-part" id="q-part-pill">Reading &amp; Writing Part 1</span>
+                <span class="pill pill-review" id="q-review-pill" style="display:none">📓 Câu ôn lại</span>
+              </div>
+              <div class="q-actions-right">
+                <button class="btn btn-sun btn-sm" id="btn-hint" type="button">💡 Gợi ý</button>
+                <button class="btn btn-white btn-sm" id="btn-speak-q" type="button">🔊 Nghe</button>
+              </div>
+            </div>
+
+            <p class="q-instruction" id="q-instruction"></p>
+
+            <div class="hint-banner" id="hint-banner" style="display:none">
+              <span style="font-size:20px;">🦉</span>
+              <span id="hint-text"></span>
+            </div>
+
+            <div id="q-body"></div>
+            <div id="q-interaction"></div>
+          </div>
+
+          <div id="explanation-slot"></div>
+        </div>
+      </section>
+
+      <!-- ================= RESULT SCREEN ================= -->
+      <section id="screen-result" class="screen">
+        <div class="result-card">
+          <div class="result-trophy" id="res-trophy">🏆</div>
+          <h2 style="margin:0;font-size:32px;font-weight:900;color:#16243A;" id="res-title">Xuất sắc quá bé ơi!</h2>
+          <p style="margin:8px 0 0;font-size:16px;font-weight:700;color:var(--ink-soft);" id="res-subtitle"></p>
+          <div class="result-stars" id="res-stars">⭐⭐⭐</div>
+
+          <div class="result-metrics">
+            <div class="metric-box">
+              <div class="metric-val" id="res-acc">100%</div>
+              <div class="metric-lbl">Độ chính xác</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-val" id="res-score">6/6</div>
+              <div class="metric-lbl">Số câu đúng</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-val" id="res-xp">+120</div>
+              <div class="metric-lbl">XP nhận được</div>
+            </div>
+          </div>
+
+          <div class="new-stickers-box" id="res-new-stickers" style="display:none"></div>
+
+          <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:16px;">
+            <button class="btn btn-green" id="btn-res-replay" type="button">🔄 Chơi thêm lượt mới</button>
+            <button class="btn btn-coral" id="btn-res-review" type="button" style="display:none">📓 Xem &amp; ôn câu sai</button>
+            <button class="btn btn-white" id="btn-res-home" type="button">🗺️ Về Bản đồ Đảo</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= MODALS ================= -->
+    <!-- DATA BANK & AUTO/MANUAL UPDATE MODAL -->
+    <div class="modal-backdrop" id="modal-databank">
+      <div class="modal-panel" style="max-width:860px;">
+        <div class="modal-head">
+          <h3 class="modal-title">🗄️ Quản lý &amp; Cập nhật Ngân hàng Đề</h3>
+          <button class="icon-btn" data-close="modal-databank" type="button">✕</button>
+        </div>
+
+        <div class="db-tabs">
+          <button class="db-tab active" data-dbtab="sync" type="button">🔄 Auto-Update &amp; Nguồn</button>
+          <button class="db-tab" data-dbtab="import" type="button">📁 Nhập / Xuất File</button>
+          <button class="db-tab" data-dbtab="add" type="button">✍️ Thêm câu mới</button>
+          <button class="db-tab" data-dbtab="browse" type="button">📚 Duyệt câu hỏi (<span id="db-total-count">72</span>)</button>
+        </div>
+
+        <!-- TAB 1: AUTO UPDATE -->
+        <div class="db-pane active" id="dbpane-sync">
+          <div class="db-card">
+            <div class="db-row">
+              <div>
+                <h4>Trạng thái đồng bộ hiện tại</h4>
+                <div style="font-size:14px;font-weight:700;color:var(--ink-soft);" id="db-status-detail">
+                  Phiên bản: v1.0.0 · 72 câu hỏi
+                </div>
+              </div>
+              <button class="btn btn-blue btn-sm" id="btn-sync-now" type="button">🔄 Kiểm tra &amp; Cập nhật ngay</button>
+            </div>
+          </div>
+
+          <div class="db-card">
+            <h4>⚙️ Cài đặt Tự động cập nhật (Auto-Update)</h4>
+            <div class="mode-switch-row" style="margin-top:6px;">
+              <div>
+                <div style="font-size:14px;font-weight:800;">Tự kiểm tra khi mở app &amp; khi có mạng lại</div>
+                <div style="font-size:12px;color:var(--muted);font-weight:700;">Giữ nguyên sao ⭐, XP và Sổ tay câu sai của bé</div>
+              </div>
+              <button class="btn btn-sm btn-green" id="btn-toggle-autosync" type="button">Đang BẬT</button>
+            </div>
+            <div class="mode-switch-row">
+              <div>
+                <div style="font-size:14px;font-weight:800;">Chu kỳ tự kiểm tra nền</div>
+                <div style="font-size:12px;color:var(--muted);font-weight:700;">Khi app đang mở trên iPad</div>
+              </div>
+              <select class="form-select" id="select-sync-interval" style="max-width:170px;">
+                <option value="0">Chỉ khi mở app</option>
+                <option value="10">Mỗi 10 phút</option>
+                <option value="30" selected>Mỗi 30 phút</option>
+                <option value="60">Mỗi 60 phút</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="db-card">
+            <h4>🌐 Nguồn dữ liệu từ xa (JSON hoặc Google Sheets CSV)</h4>
+            <p style="margin:0 0 8px;font-size:13px;font-weight:600;color:var(--ink-soft);line-height:1.45;">
+              Mặc định app tự động đồng bộ từ <code>./data/manifest.json</code> của máy chủ. Phụ huynh cũng có thể dán link <strong>GitHub Raw JSON</strong> hoặc link <strong>Google Sheets → Tệp → Chia sẻ → Xuất bản lên web (CSV)</strong> để tự cập nhật mỗi khi thêm câu hỏi!
+            </p>
+            <label class="form-label" for="input-remote-url">URL nguồn dữ liệu (để trống = dùng mặc định của app):</label>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <input id="input-remote-url" class="text-input" style="flex:1;min-width:220px;" type="url" placeholder="https://raw.githubusercontent.com/.../questions.json hoặc link CSV Google Sheets" />
+              <button class="btn btn-green btn-sm" id="btn-save-remote-url" type="button">💾 Lưu &amp; Đồng bộ</button>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">
+              <button class="btn btn-white btn-sm" id="btn-use-default-source" type="button">↩️ Về nguồn mặc định</button>
+            </div>
+          </div>
+
+          <div class="db-card">
+            <h4>📝 Nhật ký đồng bộ</h4>
+            <div class="db-log" id="db-sync-log">Chưa có bản ghi đồng bộ.</div>
+          </div>
+        </div>
+
+        <!-- TAB 2: MANUAL IMPORT / EXPORT -->
+        <div class="db-pane" id="dbpane-import">
+          <div class="db-card">
+            <h4>📥 Nhập file JSON hoặc CSV từ iPad / máy tính</h4>
+            <p style="margin:0 0 10px;font-size:13px;font-weight:600;color:var(--ink-soft);">
+              Chọn chế độ nạp trước khi chọn file: <strong>Gộp thêm</strong> (giữ câu cũ, thêm câu mới / cập nhật câu trùng ID) hoặc <strong>Thay thế toàn bộ</strong>.
+            </p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
+              <label style="display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:800;">
+                <input type="radio" name="import-mode" value="merge" checked /> Gộp thêm &amp; cập nhật (Khuyên dùng)
+              </label>
+              <label style="display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:800;">
+                <input type="radio" name="import-mode" value="replace" /> Thay thế toàn bộ (trừ câu tự tạo)
+              </label>
+            </div>
+            <label class="file-drop" for="input-import-file">
+              <span style="font-size:28px;">📂</span>
+              <span>Chạm để chọn file <strong>.json</strong> hoặc <strong>.csv</strong></span>
+              <span style="font-size:12px;color:var(--muted);">App sẽ tự kiểm tra lỗi từng câu trước khi nạp!</span>
+              <input id="input-import-file" type="file" accept=".json,.csv,application/json,text/csv" />
+            </label>
+            <div id="import-feedback" style="margin-top:10px;font-size:14px;font-weight:700;"></div>
+          </div>
+
+          <div class="db-card">
+            <h4>📤 Xuất dữ liệu &amp; File mẫu Google Sheets</h4>
+            <p style="margin:0 0 10px;font-size:13px;font-weight:600;color:var(--ink-soft);">
+              Xuất file <code>questions.json</code> để sao lưu hoặc đưa lên GitHub Pages giúp máy iPad của Sâu tự cập nhật. Tải file mẫu CSV để mở bằng Excel / Google Sheets.
+            </p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <button class="btn btn-blue btn-sm" id="btn-export-json" type="button">💾 Tải questions.json (cập nhật GitHub)</button>
+              <button class="btn btn-sun btn-sm" id="btn-export-csv-template" type="button">📄 Tải mẫu CSV (Google Sheets)</button>
+              <button class="btn btn-white btn-sm" id="btn-restore-factory" type="button" style="color:var(--coral-dark);border-color:#F7C2C2;">↩️ Khôi phục 72 câu gốc</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: ADD QUESTION FORM -->
+        <div class="db-pane" id="dbpane-add">
+          <div class="db-card">
+            <h4>✍️ Thêm câu hỏi mới trực tiếp vào app</h4>
+            <p style="margin:0 0 12px;font-size:13px;font-weight:600;color:var(--ink-soft);">
+              Câu thêm vào sẽ lưu ngay trên máy, có thể xuất ra JSON/CSV bất cứ lúc nào để đồng bộ cho máy khác!
+            </p>
+            <form id="form-add-q" class="form-grid">
+              <div>
+                <label class="form-label" for="aq-skill">Kỹ năng (Hòn đảo)</label>
+                <select class="form-select" id="aq-skill">
+                  <option value="vocab">🗺️ Từ vựng (R&amp;W Part 1)</option>
+                  <option value="dialogue">💬 Hội thoại (R&amp;W Part 2)</option>
+                  <option value="grammar">📝 Ngữ pháp (R&amp;W Parts 4–5)</option>
+                  <option value="listening">🎧 Nghe hiểu (Listening 1–4)</option>
+                  <option value="reading">🧩 Đọc hiểu (R&amp;W Part 5)</option>
+                </select>
+              </div>
+              <div>
+                <label class="form-label" for="aq-answer">Đáp án đúng</label>
+                <select class="form-select" id="aq-answer">
+                  <option value="0">A</option>
+                  <option value="1">B</option>
+                  <option value="2">C</option>
+                  <option value="3">D</option>
+                </select>
+              </div>
+              <div class="full">
+                <label class="form-label" for="aq-prompt">Đề bài / Câu hỏi tiếng Anh (với Ngữ pháp dùng <code>___</code> làm chỗ trống)</label>
+                <textarea class="form-textarea" id="aq-prompt" placeholder="Ví dụ: This person works in a hospital and helps sick animals." required></textarea>
+              </div>
+              <div class="full" id="aq-extra-wrap" style="display:none;">
+                <label class="form-label" for="aq-extra" id="aq-extra-label">Đoạn nghe / Bài đọc / Câu thoại A</label>
+                <textarea class="form-textarea" id="aq-extra" placeholder="Nhập lời thoại hoặc đoạn văn..."></textarea>
+              </div>
+              <div>
+                <label class="form-label" for="aq-opt0">Đáp án A</label>
+                <input class="text-input" id="aq-opt0" type="text" placeholder="a vet" required />
+              </div>
+              <div>
+                <label class="form-label" for="aq-opt1">Đáp án B</label>
+                <input class="text-input" id="aq-opt1" type="text" placeholder="a pilot" required />
+              </div>
+              <div>
+                <label class="form-label" for="aq-opt2">Đáp án C</label>
+                <input class="text-input" id="aq-opt2" type="text" placeholder="a chef" required />
+              </div>
+              <div>
+                <label class="form-label" for="aq-opt3">Đáp án D</label>
+                <input class="text-input" id="aq-opt3" type="text" placeholder="a baker" required />
+              </div>
+              <div class="full">
+                <label class="form-label" for="aq-trans">Dịch nghĩa tiếng Việt</label>
+                <input class="text-input" id="aq-trans" type="text" placeholder="Người này làm việc ở bệnh viện và chữa cho động vật bị ốm." required />
+              </div>
+              <div class="full">
+                <label class="form-label" for="aq-why">Giải thích vì sao đáp án đúng</label>
+                <textarea class="form-textarea" id="aq-why" placeholder="Từ khóa 'sick animals' chỉ bác sĩ thú y (vet)." required></textarea>
+              </div>
+              <div class="full">
+                <label class="form-label" for="aq-wrongs">Giải thích các đáp án sai (mỗi đáp án sai 1 dòng, ví dụ: sai vì là phi công)</label>
+                <textarea class="form-textarea" id="aq-wrongs" placeholder="a pilot là phi công&#10;a chef là đầu bếp&#10;a baker là thợ làm bánh"></textarea>
+              </div>
+              <div>
+                <label class="form-label" for="aq-tip">Mẹo nhớ thi Flyers</label>
+                <input class="text-input" id="aq-tip" type="text" placeholder="Thấy 'animals + doctor' → vet!" />
+              </div>
+              <div>
+                <label class="form-label" for="aq-vocab">Từ vựng (cách nhau dấu ; dạng eng=vi)</label>
+                <input class="text-input" id="aq-vocab" type="text" placeholder="vet=bác sĩ thú y; sick=bị ốm" />
+              </div>
+              <div class="full" style="display:flex;justify-content:flex-end;gap:10px;">
+                <button class="btn btn-green" type="submit">➕ Lưu câu hỏi vào ngân hàng</button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- TAB 4: BROWSE -->
+        <div class="db-pane" id="dbpane-browse">
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px;">
+            <input class="text-input" id="db-search" style="flex:1;min-width:200px;" type="text" placeholder="🔍 Tìm theo từ khóa, ngữ pháp, đáp án..." />
+            <select class="form-select" id="db-filter-skill" style="max-width:200px;">
+              <option value="all">Tất cả kỹ năng</option>
+              <option value="vocab">🗺️ Từ vựng</option>
+              <option value="dialogue">💬 Hội thoại</option>
+              <option value="grammar">📝 Ngữ pháp</option>
+              <option value="listening">🎧 Nghe hiểu</option>
+              <option value="builder">🔤 Ghép câu</option>
+              <option value="reading">🧩 Đọc hiểu</option>
+            </select>
+          </div>
+          <div id="db-browse-list" style="max-height:420px;overflow-y:auto;"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Profile Modal -->
+    <div class="modal-backdrop" id="modal-profile">
+      <div class="modal-panel" style="max-width:520px;">
+        <div class="modal-head">
+          <h3 class="modal-title">🎒 Hồ sơ Nhà Thám Hiểm</h3>
+          <button class="icon-btn" data-close="modal-profile" type="button">✕</button>
+        </div>
+        <label for="input-player-name" style="display:block;font-size:14px;font-weight:800;margin-bottom:6px;">Tên của bé:</label>
+        <input id="input-player-name" class="text-input" type="text" maxlength="18" placeholder="Ví dụ: Sâu, Minh Anh..." />
+        <div style="font-size:14px;font-weight:800;margin-top:16px;">Chọn người bạn đồng hành:</div>
+        <div class="avatar-picker" id="avatar-picker"></div>
+        <button class="btn btn-blue" id="btn-save-profile" type="button" style="width:100%">Lưu hồ sơ ✓</button>
+      </div>
+    </div>
+
+    <!-- Sticker Album Modal -->
+    <div class="modal-backdrop" id="modal-stickers">
+      <div class="modal-panel">
+        <div class="modal-head">
+          <h3 class="modal-title">🏆 Bộ Sưu Tập Huy Hiệu Flyers</h3>
+          <button class="icon-btn" data-close="modal-stickers" type="button">✕</button>
+        </div>
+        <p style="margin:0 0 14px;font-size:14px;font-weight:700;color:var(--ink-soft);" id="stickers-summary"></p>
+        <div class="stickers-grid" id="stickers-grid"></div>
+      </div>
+    </div>
+
+    <!-- Mistake Notebook Modal -->
+    <div class="modal-backdrop" id="modal-mistakes">
+      <div class="modal-panel">
+        <div class="modal-head">
+          <h3 class="modal-title">📓 Sổ Tay Câu Hay Sai</h3>
+          <button class="icon-btn" data-close="modal-mistakes" type="button">✕</button>
+        </div>
+        <div id="mistakes-body"></div>
+      </div>
+    </div>
+
+    <!-- Parent Stats Modal -->
+    <div class="modal-backdrop" id="modal-parent">
+      <div class="modal-panel">
+        <div class="modal-head">
+          <h3 class="modal-title">📊 Góc Phụ Huynh &amp; Giáo Viên</h3>
+          <button class="icon-btn" data-close="modal-parent" type="button">✕</button>
+        </div>
+        <div id="parent-body"></div>
+      </div>
+    </div>
+
+    <!-- iPad Install Guide Modal -->
+    <div class="modal-backdrop" id="modal-ipad">
+      <div class="modal-panel" style="max-width:600px;">
+        <div class="modal-head">
+          <h3 class="modal-title">📱 Cài Flyers Quest Online lên iPad 10</h3>
+          <button class="icon-btn" data-close="modal-ipad" type="button">✕</button>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px;font-size:15px;line-height:1.55;font-weight:600;">
+          <div class="exp-block exp-trans">
+            <div class="exp-block-label">Bước 1 · Mở link HTTPS bằng Safari</div>
+            Mở đường dẫn online của app (ví dụ GitHub Pages hoặc Netlify) trực tiếp bằng <strong>Safari</strong> trên iPad của Sâu (iPadOS 26.6).
+          </div>
+          <div class="exp-block exp-why">
+            <div class="exp-block-label">Bước 2 · Thêm vào Màn hình chính</div>
+            Nhấn nút <strong>Chia sẻ (Share ⬆️)</strong> → chọn <strong>Thêm vào MH chính (Add to Home Screen)</strong>. App sẽ có biểu tượng Cú Pip riêng, mở toàn màn hình, chạy offline được cả khi tắt Wi-Fi!
+          </div>
+          <div class="exp-block exp-tip">
+            <div class="exp-block-label">Bước 3 · Tự động cập nhật ngân hàng câu hỏi</div>
+            Mỗi khi bạn sửa file <code>data/questions.json</code> (hoặc sửa Google Sheets CSV đã kết nối), mở app trên iPad là app <strong>tự động tải câu mới</strong> mà không cần cài lại. Bạn cũng có thể bấm nút <strong>🟢 72 câu</strong> ở thanh trên để cập nhật hoặc thêm câu thủ công ngay!
+          </div>
+          <div class="exp-block exp-vocab">
+            <div class="exp-block-label">Bước 4 · Bật giọng Anh-Anh chuẩn Cambridge</div>
+            Vào <strong>Cài đặt → Trợ năng → Đọc nội dung → Giọng nói → English (UK)</strong> và tải giọng <em>Serena / Daniel / Martha</em>.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

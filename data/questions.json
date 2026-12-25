@@ -1,0 +1,3070 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-25T15:58:40.486Z",
+  "title": "Flyers Quest — Ngân hàng gốc Cambridge A2 Flyers",
+  "questions": [
+    {
+      "id": "v01",
+      "skill": "vocab",
+      "part": "R&W Part 1",
+      "type": "mcq",
+      "prompt": "This person flies into space in a rocket and wears a special suit.",
+      "clue": "Từ khóa: 'flies into space' (bay vào vũ trụ) và 'rocket' (tên lửa).",
+      "options": [
+        "an astronaut",
+        "a pilot",
+        "a mechanic",
+        "a firefighter"
+      ],
+      "optEmoji": [
+        "🧑‍🚀",
+        "👨‍✈️",
+        "🔧",
+        "🧑‍🚒"
+      ],
+      "answer": 0,
+      "speakText": "This person flies into space in a rocket and wears a special suit. The answer is an astronaut.",
+      "trans": "Người này bay vào vũ trụ trên một chiếc tên lửa và mặc bộ đồ đặc biệt.",
+      "why": "Cụm từ <b>flies into space</b> (bay vào không gian) và <b>rocket</b> (tên lửa) chỉ đúng nghề <b>astronaut</b> (phi hành gia).",
+      "wrongReasons": {
+        "1": "<b>a pilot</b> là phi công lái máy bay trên bầu trời, không bay vào vũ trụ bằng tên lửa.",
+        "2": "<b>a mechanic</b> là thợ sửa xe/máy móc ở gara.",
+        "3": "<b>a firefighter</b> là lính cứu hỏa, chuyên dập lửa và cứu người."
+      },
+      "tip": "Trong Part 1, chỉ cần gạch chân 2 từ khóa (space + rocket) là khoanh ngay 'astronaut'!",
+      "vocab": [
+        [
+          "astronaut",
+          "phi hành gia"
+        ],
+        [
+          "rocket",
+          "tên lửa"
+        ],
+        [
+          "space",
+          "vũ trụ"
+        ]
+      ]
+    },
+    {
+      "id": "v02",
+      "skill": "vocab",
+      "part": "R&W Part 1",
+      "type": "mcq",
+      "prompt": "You can go to this shop when you feel ill and need to buy medicine.",
+      "clue": "Từ khóa: 'shop' (cửa hàng), 'feel ill' (bị ốm) và 'buy medicine' (mua thuốc).",
+      "options": [
+        "a bookshop",
+        "a chemist's",
+        "a bakery",
+        "a post office"
+      ],
+      "optEmoji": [
+        "📚",
+        "💊",
+        "🥐",
+        "📮"
+      ],
+      "answer": 1,
+      "speakText": "You can go to this shop when you feel ill and need to buy medicine. The answer is a chemist's.",
+      "trans": "Bạn có thể đến cửa hàng này khi thấy bị ốm và cần mua thuốc.",
+      "why": "Trong tiếng Anh-Anh (Cambridge Flyers), <b>chemist's</b> (hoặc pharmacy) là hiệu thuốc — nơi bán <b>medicine</b> (thuốc).",
+      "wrongReasons": {
+        "0": "<b>a bookshop</b> là hiệu sách, không bán thuốc.",
+        "2": "<b>a bakery</b> là tiệm bánh mì, bánh ngọt.",
+        "3": "<b>a post office</b> là bưu điện, nơi gửi thư và bưu kiện."
+      },
+      "tip": "Flyers dùng tiếng Anh-Anh nên hãy nhớ kỹ: <b>chemist's</b> = hiệu thuốc, <b>lift</b> = thang máy, <b>biscuit</b> = bánh quy!",
+      "vocab": [
+        [
+          "chemist's",
+          "hiệu thuốc"
+        ],
+        [
+          "medicine",
+          "thuốc uống"
+        ],
+        [
+          "feel ill",
+          "cảm thấy ốm"
+        ]
+      ]
+    },
+    {
+      "id": "v03",
+      "skill": "vocab",
+      "part": "R&W Part 1",
+      "type": "mcq",
+      "prompt": "This is a big bag that you carry on your back when you go camping or hiking.",
+      "clue": "Chú ý nơi đeo túi: 'on your back' (trên lưng) khi đi cắm trại.",
+      "options": [
+        "a suitcase",
+        "a handbag",
+        "a rucksack",
+        "a pocket"
+      ],
+      "optEmoji": [
+        "🧳",
+        "👜",
+        "🎒",
+        "👖"
+      ],
+      "answer": 2,
+      "speakText": "This is a big bag that you carry on your back when you go camping or hiking. The answer is a rucksack.",
+      "trans": "Đây là chiếc túi lớn bạn đeo trên lưng khi đi cắm trại hoặc leo núi.",
+      "why": "<b>rucksack</b> (từ Anh-Anh của backpack) nghĩa là ba lô đeo trên lưng (<b>carry on your back</b>).",
+      "wrongReasons": {
+        "0": "<b>a suitcase</b> là vali kéo/xách tay khi đi du lịch.",
+        "1": "<b>a handbag</b> là túi xách tay nhỏ, không đeo trên lưng khi cắm trại.",
+        "3": "<b>a pocket</b> là túi nhỏ may sẵn trên quần áo, không phải chiếc túi lớn."
+      },
+      "tip": "Thấy 'carry on your back' → chọn ngay <b>rucksack</b> (hoặc backpack)!",
+      "vocab": [
+        [
+          "rucksack",
+          "ba lô"
+        ],
+        [
+          "camping",
+          "cắm trại"
+        ],
+        [
+          "hiking",
+          "đi bộ đường dài"
+        ]
+      ]
+    },
+    {
+      "id": "v04",
+      "skill": "vocab",
+      "part": "R&W Part 1",
+      "type": "mcq",
+      "prompt": "This slow animal has a hard shell on its back and can live for a very long time.",
+      "clue": "Loài vật chậm chạp có 'hard shell' (mai cứng) và sống rất thọ.",
+      "options": [
+        "a lizard",
+        "a swan",
+        "a camel",
+        "a tortoise"
+      ],
+      "optEmoji": [
+        "🦎",
+        "🦢",
+        "🐪",
+        "🐢"
+      ],
+      "answer": 3,
+      "speakText": "This slow animal has a hard shell on its back and can live for a very long time. The answer is a tortoise.",
+      "trans": "Loài vật chậm chạp này có một chiếc mai cứng trên lưng và sống rất lâu.",
+      "why": "<b>tortoise</b> là con rùa cạn — nổi tiếng đi chậm (<b>slow</b>), có mai cứng (<b>hard shell</b>) và tuổi thọ cao.",
+      "wrongReasons": {
+        "0": "<b>a lizard</b> là con thằn lằn, không có mai cứng trên lưng.",
+        "1": "<b>a swan</b> là thiên nga, loài chim có lông vũ và biết bơi.",
+        "2": "<b>a camel</b> là lạc đà sống ở sa mạc, có bướu chứ không có mai."
+      },
+      "tip": "Phân biệt: <b>tortoise</b> (rùa cạn, chân trụ), <b>turtle</b> (rùa biển, có chân chèo). Cả hai đều có 'shell'!",
+      "vocab": [
+        [
+          "tortoise",
+          "rùa cạn"
+        ],
+        [
+          "hard shell",
+          "mai cứng"
+        ],
+        [
+          "slow",
+          "chậm chạp"
+        ]
+      ]
+    },
+    {
+      "id": "v05",
+      "skill": "vocab",
+      "part": "R&W Part 1",
+      "type": "mcq",
+      "prompt": "Children like sitting on this to slide fast down a hill covered in snow.",
+      "clue": "Trò chơi trên đồi phủ đầy tuyết ('hill covered in snow').",
+      "options": [
+        "a sledge",
+        "a skateboard",
+        "a bicycle",
+        "a tent"
+      ],
+      "optEmoji": [
+        "🛷",
+        "🛹",
+        "🚲",
+        "⛺"
+      ],
+      "answer": 0,
+      "speakText": "Children like sitting on this to slide fast down a hill covered in snow. The answer is a sledge.",
+      "trans": "Trẻ em thích ngồi lên thứ này để trượt thật nhanh xuống ngọn đồi phủ tuyết.",
+      "why": "<b>a sledge</b> là xe trượt tuyết, đúng với hành động <b>slide down a hill covered in snow</b>.",
+      "wrongReasons": {
+        "1": "<b>a skateboard</b> là ván trượt đường phố có bánh xe, không dùng để ngồi trượt trên tuyết.",
+        "2": "<b>a bicycle</b> là xe đạp, rất khó đi và trượt trên tuyết dày.",
+        "3": "<b>a tent</b> là cái lều để ngủ khi cắm trại."
+      },
+      "tip": "Nhóm từ mùa đông Flyers rất hay gặp: <b>sledge</b> (xe trượt tuyết), <b>ski</b> (ván trượt), <b>snowball</b> (bóng tuyết), <b>gloves</b> (găng tay).",
+      "vocab": [
+        [
+          "sledge",
+          "xe trượt tuyết"
+        ],
+        [
+          "slide down",
+          "trượt xuống"
+        ],
+        [
+          "covered in snow",
+          "phủ đầy tuyết"
+        ]
+      ]
+    },
+    {
+      "id": "v06",
+      "skill": "vocab",
+      "part": "R&W Part 1",
+      "type": "mcq",
+      "prompt": "You put a letter inside this paper cover before you write the address and send it.",
+      "clue": "Thứ bằng giấy dùng để đựng thư ('letter') và ghi địa chỉ.",
+      "options": [
+        "a diary",
+        "an envelope",
+        "a postcard",
+        "a magazine"
+      ],
+      "optEmoji": [
+        "📔",
+        "✉️",
+        "🖼️",
+        "📰"
+      ],
+      "answer": 1,
+      "speakText": "You put a letter inside this paper cover before you write the address and send it. The answer is an envelope.",
+      "trans": "Bạn đặt lá thư vào bên trong lớp vỏ giấy này trước khi viết địa chỉ và gửi đi.",
+      "why": "<b>an envelope</b> là cái phong bì thư. Cụm <b>put a letter inside this paper cover</b> miêu tả chính xác công dụng của phong bì.",
+      "wrongReasons": {
+        "0": "<b>a diary</b> là cuốn nhật ký để ghi lại chuyện hằng ngày.",
+        "2": "<b>a postcard</b> là bưu thiếp có hình ảnh, không có vỏ để bỏ thư vào bên trong.",
+        "3": "<b>a magazine</b> là tạp chí để đọc tin tức, truyện tranh."
+      },
+      "tip": "Combo bưu điện Flyers: <b>letter</b> (thư) → <b>envelope</b> (phong bì) → <b>stamp</b> (tem) → <b>post office</b> (bưu điện).",
+      "vocab": [
+        [
+          "envelope",
+          "phong bì"
+        ],
+        [
+          "address",
+          "địa chỉ"
+        ],
+        [
+          "stamp",
+          "con tem"
+        ]
+      ]
+    },
+    {
+      "id": "v07",
+      "skill": "vocab",
+      "part": "R&W Part 1",
+      "type": "mcq",
+      "prompt": "This huge triangle building made of stone was built in Egypt thousands of years ago.",
+      "clue": "Công trình hình tam giác bằng đá ở Ai Cập ('Egypt').",
+      "options": [
+        "a bridge",
+        "a theatre",
+        "a pyramid",
+        "a college"
+      ],
+      "optEmoji": [
+        "🌉",
+        "🎭",
+        "🔺",
+        "🏛️"
+      ],
+      "answer": 2,
+      "speakText": "This huge triangle building made of stone was built in Egypt thousands of years ago. The answer is a pyramid.",
+      "trans": "Công trình hình tam giác khổng lồ bằng đá này được xây ở Ai Cập từ hàng nghìn năm trước.",
+      "why": "<b>a pyramid</b> là kim tự tháp — công trình nổi tiếng có dạng tam giác (<b>triangle</b>) ở Ai Cập (<b>Egypt</b>).",
+      "wrongReasons": {
+        "0": "<b>a bridge</b> là cây cầu bắc qua sông hoặc đường.",
+        "1": "<b>a theatre</b> là nhà hát để xem kịch.",
+        "3": "<b>a college</b> là trường cao đẳng/đại học."
+      },
+      "tip": "Thấy 'Egypt' + 'stone' + 'triangle' → chắc chắn là <b>pyramid</b>!",
+      "vocab": [
+        [
+          "pyramid",
+          "kim tự tháp"
+        ],
+        [
+          "huge",
+          "khổng lồ"
+        ],
+        [
+          "triangle",
+          "hình tam giác"
+        ]
+      ]
+    },
+    {
+      "id": "v08",
+      "skill": "vocab",
+      "part": "R&W Part 1",
+      "type": "mcq",
+      "prompt": "This mountain has a hole at the top and sometimes hot fire and smoke come out.",
+      "clue": "Ngọn núi có lỗ ở đỉnh phun ra lửa và khói.",
+      "options": [
+        "a cave",
+        "a desert",
+        "an island",
+        "a volcano"
+      ],
+      "optEmoji": [
+        "🕳️",
+        "🏜️",
+        "🏝️",
+        "🌋"
+      ],
+      "answer": 3,
+      "speakText": "This mountain has a hole at the top and sometimes hot fire and smoke come out. The answer is a volcano.",
+      "trans": "Ngọn núi này có một cái hố trên đỉnh và đôi khi có lửa nóng cùng khói phun ra.",
+      "why": "<b>a volcano</b> là núi lửa — đúng hoàn toàn với miêu tả <b>mountain</b> + <b>hot fire and smoke come out</b>.",
+      "wrongReasons": {
+        "0": "<b>a cave</b> là hang động bên trong núi, không phun lửa và khói.",
+        "1": "<b>a desert</b> là sa mạc đầy cát, nóng và khô.",
+        "2": "<b>an island</b> là hòn đảo được nước bao quanh."
+      },
+      "tip": "Từ địa lý hay thi: <b>volcano</b> (núi lửa), <b>waterfall</b> (thác nước), <b>stream</b> (dòng suối), <b>cave</b> (hang động).",
+      "vocab": [
+        [
+          "volcano",
+          "núi lửa"
+        ],
+        [
+          "smoke",
+          "khói"
+        ],
+        [
+          "hole",
+          "cái lỗ/miệng"
+        ]
+      ]
+    },
+    {
+      "id": "v09",
+      "skill": "vocab",
+      "part": "R&W Part 1",
+      "type": "mcq",
+      "prompt": "This person writes stories and news for newspapers or magazines.",
+      "clue": "Người viết tin tức cho 'newspapers' (báo) và 'magazines' (tạp chí).",
+      "options": [
+        "a journalist",
+        "a dentist",
+        "a waiter",
+        "a singer"
+      ],
+      "optEmoji": [
+        "📰",
+        "🦷",
+        "🍽️",
+        "🎤"
+      ],
+      "answer": 0,
+      "speakText": "This person writes stories and news for newspapers or magazines. The answer is a journalist.",
+      "trans": "Người này viết các câu chuyện và tin tức cho báo hoặc tạp chí.",
+      "why": "<b>a journalist</b> là nhà báo / phóng viên. Họ chuyên tìm tin tức (<b>news</b>) và viết bài cho báo chí.",
+      "wrongReasons": {
+        "1": "<b>a dentist</b> là nha sĩ khám răng.",
+        "2": "<b>a waiter</b> là người phục vụ ở nhà hàng.",
+        "3": "<b>a singer</b> là ca sĩ hát trên sân khấu."
+      },
+      "tip": "Mẹo đuôi nghề nghiệp: từ có đuôi <b>-ist</b> thường là chỉ người làm nghề/đam mê (journalist, dentist, artist, scientist).",
+      "vocab": [
+        [
+          "journalist",
+          "nhà báo"
+        ],
+        [
+          "newspaper",
+          "tờ báo"
+        ],
+        [
+          "news",
+          "tin tức"
+        ]
+      ]
+    },
+    {
+      "id": "v10",
+      "skill": "vocab",
+      "part": "R&W Part 1",
+      "type": "mcq",
+      "prompt": "You use this small metal thing to open the front door of your house.",
+      "clue": "Đồ vật nhỏ bằng kim loại dùng để mở cửa nhà.",
+      "options": [
+        "a fork",
+        "a key",
+        "a ring",
+        "a spoon"
+      ],
+      "optEmoji": [
+        "🍴",
+        "🔑",
+        "💍",
+        "🥄"
+      ],
+      "answer": 1,
+      "speakText": "You use this small metal thing to open the front door of your house. The answer is a key.",
+      "trans": "Bạn dùng vật nhỏ bằng kim loại này để mở cửa trước của ngôi nhà.",
+      "why": "<b>a key</b> là chìa khóa — đồ vật bằng kim loại (<b>metal</b>) dùng để mở khóa cửa (<b>open the door</b>).",
+      "wrongReasons": {
+        "0": "<b>a fork</b> là cái nĩa dùng để ăn.",
+        "2": "<b>a ring</b> là chiếc nhẫn đeo tay.",
+        "3": "<b>a spoon</b> là cái thìa để múc canh/súp."
+      },
+      "tip": "Đề hay gài bẫy nhiều vật cùng làm từ <b>metal</b> (kim loại), hãy đọc kỹ công dụng ở nửa sau câu!",
+      "vocab": [
+        [
+          "metal",
+          "kim loại"
+        ],
+        [
+          "key",
+          "chìa khóa"
+        ],
+        [
+          "front door",
+          "cửa chính"
+        ]
+      ]
+    },
+    {
+      "id": "v11",
+      "skill": "vocab",
+      "part": "R&W Part 1",
+      "type": "mcq",
+      "prompt": "You go to this very big place to catch a plane to another country.",
+      "clue": "Nơi lớn để bắt máy bay ('catch a plane') đi nước khác.",
+      "options": [
+        "a railway station",
+        "a museum",
+        "an airport",
+        "a circus"
+      ],
+      "optEmoji": [
+        "🚂",
+        "🏛️",
+        "✈️",
+        "🎪"
+      ],
+      "answer": 2,
+      "speakText": "You go to this very big place to catch a plane to another country. The answer is an airport.",
+      "trans": "Bạn đến nơi rất lớn này để bắt máy bay đi đến một đất nước khác.",
+      "why": "<b>an airport</b> là sân bay (ghép từ <b>air</b> = không khí + <b>port</b> = cảng/bến). Đây là nơi máy bay cất cánh.",
+      "wrongReasons": {
+        "0": "<b>a railway station</b> là nhà ga tàu hỏa, không phải máy bay.",
+        "1": "<b>a museum</b> là viện bảo tàng trưng bày hiện vật cổ.",
+        "3": "<b>a circus</b> là rạp xiếc có chú hề và ảo thuật."
+      },
+      "tip": "Nhớ cặp đôi: <b>plane → airport</b> (sân bay), <b>train → railway station</b> (ga tàu).",
+      "vocab": [
+        [
+          "airport",
+          "sân bay"
+        ],
+        [
+          "catch a plane",
+          "bắt máy bay"
+        ],
+        [
+          "country",
+          "đất nước"
+        ]
+      ]
+    },
+    {
+      "id": "v12",
+      "skill": "vocab",
+      "part": "R&W Part 1",
+      "type": "mcq",
+      "prompt": "You wear this round your neck when the weather is very cold.",
+      "clue": "Thứ bạn quàng quanh cổ ('round your neck') khi trời rét.",
+      "options": [
+        "a belt",
+        "a glove",
+        "a cap",
+        "a scarf"
+      ],
+      "optEmoji": [
+        "👖",
+        "🧤",
+        "🧢",
+        "🧣"
+      ],
+      "answer": 3,
+      "speakText": "You wear this round your neck when the weather is very cold. The answer is a scarf.",
+      "trans": "Bạn quàng thứ này quanh cổ khi thời tiết rất lạnh.",
+      "why": "<b>a scarf</b> là chiếc khăn quàng cổ — khớp với cụm từ <b>round your neck</b> (quanh cổ) và trời <b>cold</b> (lạnh).",
+      "wrongReasons": {
+        "0": "<b>a belt</b> là dây thắt lưng đeo quanh eo (waist), không phải quanh cổ.",
+        "1": "<b>a glove</b> là chiếc găng tay đeo ở bàn tay (hand), không phải cổ (neck).",
+        "2": "<b>a cap</b> là mũ lưỡi trai đội trên đầu (head)."
+      },
+      "tip": "Luôn khớp đúng bộ phận cơ thể: <b>neck → scarf</b>, <b>hands → gloves</b>, <b>waist → belt</b>, <b>head → cap/hat</b>!",
+      "vocab": [
+        [
+          "scarf",
+          "khăn quàng cổ"
+        ],
+        [
+          "neck",
+          "cái cổ"
+        ],
+        [
+          "belt",
+          "dây thắt lưng"
+        ]
+      ]
+    },
+    {
+      "id": "v13",
+      "skill": "vocab",
+      "part": "R&W Part 1",
+      "type": "mcq",
+      "prompt": "This is a sweet golden food that bees make and people put on toast.",
+      "clue": "Món ngọt màu vàng do loài ong ('bees') làm ra.",
+      "options": [
+        "honey",
+        "flour",
+        "salt",
+        "pepper"
+      ],
+      "optEmoji": [
+        "🍯",
+        "🌾",
+        "🧂",
+        "🌶️"
+      ],
+      "answer": 0,
+      "speakText": "This is a sweet golden food that bees make and people put on toast. The answer is honey.",
+      "trans": "Đây là loại thức ăn ngọt màu vàng óng do loài ong làm ra và mọi người thường phết lên bánh mì nướng.",
+      "why": "<b>honey</b> là mật ong — ngọt (<b>sweet</b>), màu vàng (<b>golden</b>) và do ong (<b>bees</b>) tạo ra.",
+      "wrongReasons": {
+        "1": "<b>flour</b> là bột mì làm từ lúa mì, không phải do ong làm.",
+        "2": "<b>salt</b> là muối có vị mặn (salty), màu trắng.",
+        "3": "<b>pepper</b> là hạt tiêu có vị cay."
+      },
+      "tip": "Từ vựng bếp núc Flyers: <b>honey</b> (mật ong), <b>flour</b> (bột mì), <b>butter</b> (bơ), <b>jam</b> (mứt), <b>sugar</b> (đường).",
+      "vocab": [
+        [
+          "honey",
+          "mật ong"
+        ],
+        [
+          "golden",
+          "màu vàng óng"
+        ],
+        [
+          "toast",
+          "bánh mì nướng"
+        ]
+      ]
+    },
+    {
+      "id": "v14",
+      "skill": "vocab",
+      "part": "R&W Part 1",
+      "type": "mcq",
+      "prompt": "You look in this piece of glass on the wall to see your own face.",
+      "clue": "Tấm kính trên tường giúp bạn nhìn thấy chính khuôn mặt mình.",
+      "options": [
+        "a window",
+        "a mirror",
+        "a blanket",
+        "a fridge"
+      ],
+      "optEmoji": [
+        "🪟",
+        "🪞",
+        "🛏️",
+        "🧊"
+      ],
+      "answer": 1,
+      "speakText": "You look in this piece of glass on the wall to see your own face. The answer is a mirror.",
+      "trans": "Bạn nhìn vào tấm kính này trên tường để thấy khuôn mặt của chính mình.",
+      "why": "<b>a mirror</b> là chiếc gương soi — phản chiếu hình ảnh để thấy <b>your own face</b>.",
+      "wrongReasons": {
+        "0": "<b>a window</b> là cửa sổ bằng kính để nhìn ra bên ngoài nhà, không soi mặt mình.",
+        "2": "<b>a blanket</b> là cái chăn đắp khi ngủ.",
+        "3": "<b>a fridge</b> là tủ lạnh để giữ đồ ăn tươi mát."
+      },
+      "tip": "Cẩn thận bẫy <b>window</b> vs <b>mirror</b>: đều là 'glass' nhưng thấy 'own face' thì 100% là <b>mirror</b>!",
+      "vocab": [
+        [
+          "mirror",
+          "gương soi"
+        ],
+        [
+          "glass",
+          "kính/thủy tinh"
+        ],
+        [
+          "own face",
+          "khuôn mặt mình"
+        ]
+      ]
+    },
+    {
+      "id": "d01",
+      "skill": "dialogue",
+      "part": "R&W Part 2",
+      "type": "mcq",
+      "speakerA": {
+        "name": "Sophia",
+        "ava": "👧",
+        "text": "What did you do last weekend, Oliver?"
+      },
+      "speakerB": {
+        "name": "Oliver",
+        "ava": "👦"
+      },
+      "clue": "Câu hỏi dùng 'What did you do...' (thì Quá khứ đơn) → câu trả lời cũng phải ở quá khứ!",
+      "options": [
+        "I'm going to play football.",
+        "I went camping with my cousins.",
+        "Yes, I love weekends very much.",
+        "At half past seven."
+      ],
+      "answer": 1,
+      "speakText": "Sophia asks: What did you do last weekend, Oliver? Oliver answers: I went camping with my cousins.",
+      "trans": "Sophia: Cuối tuần trước bạn đã làm gì thế, Oliver? — Oliver: Tớ đã đi cắm trại cùng anh chị em họ.",
+      "why": "Sophia hỏi hành động đã xảy ra (<b>did... last weekend</b>) nên Oliver phải trả lời bằng thì <b>Quá khứ đơn</b>: <b>went camping</b> (went là quá khứ của go).",
+      "wrongReasons": {
+        "0": "<b>I'm going to...</b> là thì tương lai dự định, không khớp với 'last weekend'.",
+        "2": "Câu hỏi bắt đầu bằng <b>What</b> (cái gì), không thể trả lời bằng 'Yes'.",
+        "3": "<b>At half past seven</b> là trả lời cho câu hỏi 'What time...?' (mấy giờ)."
+      },
+      "tip": "Trong Part 2, luôn kiểm tra 2 thứ trước khi chọn: <b>(1) Từ để hỏi (What/Where/When)</b> và <b>(2) Thì của động từ</b>!",
+      "vocab": [
+        [
+          "last weekend",
+          "cuối tuần trước"
+        ],
+        [
+          "went camping",
+          "đã đi cắm trại"
+        ],
+        [
+          "cousin",
+          "anh chị em họ"
+        ]
+      ]
+    },
+    {
+      "id": "d02",
+      "skill": "dialogue",
+      "part": "R&W Part 2",
+      "type": "mcq",
+      "speakerA": {
+        "name": "Harry",
+        "ava": "🧒",
+        "text": "Have you ever visited the Science Museum?"
+      },
+      "speakerB": {
+        "name": "Katy",
+        "ava": "👧"
+      },
+      "clue": "Câu hỏi bắt đầu bằng trợ động từ 'Have you ever...?' → trả lời Yes/No với 'have/haven't'!",
+      "options": [
+        "Yes, I went there last year!",
+        "It's next to the library.",
+        "Because I like rockets.",
+        "No, I didn't do my homework."
+      ],
+      "answer": 0,
+      "speakText": "Harry: Have you ever visited the Science Museum? Katy: Yes, I went there last year!",
+      "trans": "Harry: Bạn đã từng ghé thăm Bảo tàng Khoa học chưa? — Katy: Rồi, tớ đã tới đó vào năm ngoái!",
+      "why": "Câu hỏi trải nghiệm <b>Have you ever...?</b> trả lời tự nhiên bằng <b>Yes, I went there last year!</b> (khi nói rõ thời điểm cụ thể 'last year', ta chuyển sang Quá khứ đơn 'went' là chuẩn xác).",
+      "wrongReasons": {
+        "1": "<b>It's next to the library</b> là câu trả lời chỉ đường cho câu hỏi 'Where is it?'.",
+        "2": "<b>Because...</b> là câu trả lời cho 'Why...?'.",
+        "3": "Nội dung nói về bài tập về nhà, lạc đề hoàn toàn với bảo tàng."
+      },
+      "tip": "Người bản xứ rất hay trả lời 'Have you ever...?' bằng 'Yes, I + V2 + thời gian cụ thể'!",
+      "vocab": [
+        [
+          "ever",
+          "đã từng"
+        ],
+        [
+          "museum",
+          "bảo tàng"
+        ],
+        [
+          "last year",
+          "năm ngoái"
+        ]
+      ]
+    },
+    {
+      "id": "d03",
+      "skill": "dialogue",
+      "part": "R&W Part 2",
+      "type": "mcq",
+      "speakerA": {
+        "name": "Emma",
+        "ava": "👩",
+        "text": "How about making a pizza for dinner tonight?"
+      },
+      "speakerB": {
+        "name": "David",
+        "ava": "👨"
+      },
+      "clue": "'How about + V-ing?' là lời rủ rê / gợi ý → đáp lại đồng ý hoặc từ chối lịch sự.",
+      "options": [
+        "It costs five pounds.",
+        "Twice a week.",
+        "That sounds great! I'll wash my hands.",
+        "I made it yesterday."
+      ],
+      "answer": 2,
+      "speakText": "Emma: How about making a pizza for dinner tonight? David: That sounds great! I'll wash my hands.",
+      "trans": "Emma: Tối nay mình cùng làm bánh pizza ăn tối nhé? — David: Nghe tuyệt đấy! Tớ đi rửa tay ngay đây.",
+      "why": "<b>How about + V-ing?</b> là cấu trúc đưa ra gợi ý. <b>That sounds great!</b> là cách hưởng ứng cực kỳ tự nhiên và chuẩn Cambridge Flyers.",
+      "wrongReasons": {
+        "0": "<b>It costs five pounds</b> trả lời câu hỏi về giá tiền ('How much...?').",
+        "1": "<b>Twice a week</b> trả lời câu hỏi tần suất ('How often...?').",
+        "3": "<b>I made it yesterday</b> nói chuyện hôm qua, không đáp lại lời rủ tối nay ('tonight')."
+      },
+      "tip": "Thấy lời rủ <b>Let's... / Shall we...? / How about...?</b> → tìm đáp án có <b>Great idea! / That sounds fun! / Good idea!</b>",
+      "vocab": [
+        [
+          "How about...?",
+          "Hay là mình...?"
+        ],
+        [
+          "sounds great",
+          "nghe tuyệt đấy"
+        ],
+        [
+          "tonight",
+          "tối nay"
+        ]
+      ]
+    },
+    {
+      "id": "d04",
+      "skill": "dialogue",
+      "part": "R&W Part 2",
+      "type": "mcq",
+      "speakerA": {
+        "name": "Ben",
+        "ava": "👦",
+        "text": "Excuse me, how long does the bus take to the zoo?"
+      },
+      "speakerB": {
+        "name": "Lady",
+        "ava": "👩‍🦳"
+      },
+      "clue": "'How long' hỏi về khoảng thời gian (bao lâu), không hỏi giờ cụ thể hay khoảng cách.",
+      "options": [
+        "Every Sunday morning.",
+        "It's number 14.",
+        "About twenty minutes.",
+        "Yes, you can sit here."
+      ],
+      "answer": 2,
+      "speakText": "Ben: Excuse me, how long does the bus take to the zoo? Lady: About twenty minutes.",
+      "trans": "Ben: Xin lỗi, xe buýt đi đến sở thú mất bao lâu ạ? — Cô: Khoảng hai mươi phút cháu nhé.",
+      "why": "Câu hỏi <b>How long does ... take?</b> luôn hỏi khoảng thời gian di chuyển. Đáp án đúng là <b>About twenty minutes</b> (khoảng 20 phút).",
+      "wrongReasons": {
+        "0": "<b>Every Sunday morning</b> là tần suất (khi nào), không phải thời lượng đi mất bao lâu.",
+        "1": "<b>It's number 14</b> là số hiệu xe buýt (trả lời cho 'Which bus?').",
+        "3": "Trả lời lạc đề cho câu hỏi xin phép ngồi ('Can I sit here?')."
+      },
+      "tip": "Nhớ mẹo: <b>How long...?</b> → tìm đơn vị thời gian (minutes, hours, days, weeks).",
+      "vocab": [
+        [
+          "Excuse me",
+          "xin lỗi (khi hỏi)"
+        ],
+        [
+          "take (time)",
+          "mất bao lâu"
+        ],
+        [
+          "about",
+          "khoảng chừng"
+        ]
+      ]
+    },
+    {
+      "id": "d05",
+      "skill": "dialogue",
+      "part": "R&W Part 2",
+      "type": "mcq",
+      "speakerA": {
+        "name": "Lucy",
+        "ava": "👧",
+        "text": "I'm sorry I broke your favourite pencil."
+      },
+      "speakerB": {
+        "name": "Sam",
+        "ava": "👦"
+      },
+      "clue": "Bạn Lucy đang xin lỗi ('I'm sorry') → Sam nên đáp lại lịch sự để bỏ qua.",
+      "options": [
+        "Never mind! I've got another one.",
+        "Yes, I broke my arm too.",
+        "You're welcome!",
+        "Here is my new eraser."
+      ],
+      "answer": 0,
+      "speakText": "Lucy: I'm sorry I broke your favourite pencil. Sam: Never mind! I've got another one.",
+      "trans": "Lucy: Tớ xin lỗi vì đã làm gãy cây bút chì yêu thích của cậu. — Sam: Không sao đâu! Tớ có cây khác rồi.",
+      "why": "Khi ai đó nói <b>I'm sorry</b> (xin lỗi), câu đáp lịch sự tự nhiên nhất là <b>Never mind!</b> hoặc <b>That's OK! / Don't worry!</b>.",
+      "wrongReasons": {
+        "1": "<b>broke my arm</b> (gãy tay) là câu nói đùa vô lý và không đúng ngữ cảnh đáp lại lời xin lỗi.",
+        "2": "<b>You're welcome!</b> chỉ dùng để đáp lại lời cảm ơn (<b>Thank you</b>), KHÔNG dùng cho lời xin lỗi!",
+        "3": "Đưa cục tẩy chẳng liên quan đến việc bạn vừa làm gãy bút chì."
+      },
+      "tip": "Đừng bao giờ nhầm 2 cặp vàng: <b>Thank you → You're welcome</b> | <b>I'm sorry → Never mind / That's OK!</b>",
+      "vocab": [
+        [
+          "broke",
+          "đã làm gãy/vỡ"
+        ],
+        [
+          "Never mind",
+          "không sao đâu"
+        ],
+        [
+          "another one",
+          "cái khác"
+        ]
+      ]
+    },
+    {
+      "id": "d06",
+      "skill": "dialogue",
+      "part": "R&W Part 2",
+      "type": "mcq",
+      "speakerA": {
+        "name": "Dad",
+        "ava": "👨",
+        "text": "Whose trainers are these on the stairs?"
+      },
+      "speakerB": {
+        "name": "May",
+        "ava": "👧"
+      },
+      "clue": "'Whose' hỏi về người sở hữu (của ai?) → đáp án phải chỉ sự sở hữu ('mine / yours / Tom's').",
+      "options": [
+        "They are very expensive.",
+        "I think they're my brother's.",
+        "I bought them in town.",
+        "No, I don't like running."
+      ],
+      "answer": 1,
+      "speakText": "Dad: Whose trainers are these on the stairs? May: I think they're my brother's.",
+      "trans": "Bố: Đôi giày thể thao trên cầu thang này là của ai thế? — May: Con nghĩ chúng là của anh trai con ạ.",
+      "why": "Từ để hỏi <b>Whose</b> (của ai) đòi hỏi câu trả lời có dấu hiệu sở hữu như <b>'s</b> (<b>my brother's</b>) hoặc đại từ sở hữu (mine, hers, theirs).",
+      "wrongReasons": {
+        "0": "Nói về giá cả (đắt) chứ không nói đôi giày của ai.",
+        "2": "Nói về nơi mua (trả lời 'Where did you buy them?').",
+        "3": "Trả lời lạc đề với câu hỏi sở hữu."
+      },
+      "tip": "Phân biệt nhanh: <b>Who's</b> = Who is (ai) | <b>Whose</b> = của ai (đáp bằng <b>'s / mine / yours</b>)!",
+      "vocab": [
+        [
+          "Whose...?",
+          "của ai?"
+        ],
+        [
+          "trainers",
+          "giày thể thao"
+        ],
+        [
+          "stairs",
+          "cầu thang"
+        ]
+      ]
+    },
+    {
+      "id": "d07",
+      "skill": "dialogue",
+      "part": "R&W Part 2",
+      "type": "mcq",
+      "speakerA": {
+        "name": "Teacher",
+        "ava": "👩‍🏫",
+        "text": "Would you like to help me carry these books, Jack?"
+      },
+      "speakerB": {
+        "name": "Jack",
+        "ava": "👦"
+      },
+      "clue": "'Would you like to...?' là lời mời/nhờ giúp đỡ lịch sự.",
+      "options": [
+        "I've already read that book.",
+        "They are on the bottom shelf.",
+        "No, I wouldn't go there.",
+        "Of course! I can take the heavy ones."
+      ],
+      "answer": 3,
+      "speakText": "Teacher: Would you like to help me carry these books, Jack? Jack: Of course! I can take the heavy ones.",
+      "trans": "Cô giáo: Jack ơi, em có muốn giúp cô bê đống sách này không? — Jack: Tất nhiên rồi ạ! Em có thể bê những quyển nặng.",
+      "why": "<b>Of course!</b> (Tất nhiên rồi!) là cách đồng ý giúp đỡ cực kỳ lịch sự và tự nhiên, còn <b>the heavy ones</b> thay cho 'heavy books'.",
+      "wrongReasons": {
+        "0": "Nói về việc đã đọc sách, không trả lời lời nhờ bê sách.",
+        "1": "Chỉ vị trí sách, lạc đề với câu hỏi muốn giúp không.",
+        "2": "'go there' (đến đó) chẳng khớp với hành động bê sách trong lớp."
+      },
+      "tip": "Trong Flyers, từ <b>one / ones</b> thường dùng để thay thế danh từ đã nhắc tới tránh lặp lại (books → heavy ones)!",
+      "vocab": [
+        [
+          "Would you like to...?",
+          "bạn có muốn...?"
+        ],
+        [
+          "carry",
+          "mang/bê"
+        ],
+        [
+          "Of course",
+          "tất nhiên rồi"
+        ]
+      ]
+    },
+    {
+      "id": "d08",
+      "skill": "dialogue",
+      "part": "R&W Part 2",
+      "type": "mcq",
+      "speakerA": {
+        "name": "Anna",
+        "ava": "👧",
+        "text": "What does your new English teacher look like?"
+      },
+      "speakerB": {
+        "name": "Nick",
+        "ava": "👦"
+      },
+      "clue": "Phân biệt 'look like' (ngoại hình trông thế nào) với 'like' (thích gì)!",
+      "options": [
+        "She's tall with curly brown hair.",
+        "She likes reading detective stories.",
+        "Yes, she is very nice to us.",
+        "She's from Oxford."
+      ],
+      "answer": 0,
+      "speakText": "Anna: What does your new English teacher look like? Nick: She's tall with curly brown hair.",
+      "trans": "Anna: Cô giáo tiếng Anh mới của cậu trông như thế nào? — Nick: Cô ấy cao và có mái tóc nâu xoăn.",
+      "why": "Cấu trúc <b>What does ... look like?</b> luôn hỏi về <b>ngoại hình</b> (cao/thấp, tóc, mắt, đeo kính...). Vì vậy đáp án <b>tall with curly brown hair</b> là chuẩn xác nhất.",
+      "wrongReasons": {
+        "1": "<b>She likes...</b> trả lời về sở thích ('What does she like?'), bị bẫy lặp từ 'like'!",
+        "2": "Câu hỏi có 'What', không trả lời bằng 'Yes'; vả lại 'nice' là tính cách.",
+        "3": "<b>She's from Oxford</b> trả lời câu hỏi quê quán ('Where is she from?')."
+      },
+      "tip": "Bẫy kinh điển Flyers: <b>look like</b> = ngoại hình | <b>be like</b> = tính cách | <b>like</b> = sở thích!",
+      "vocab": [
+        [
+          "look like",
+          "trông như thế nào"
+        ],
+        [
+          "curly hair",
+          "tóc xoăn"
+        ],
+        [
+          "detective",
+          "trinh thám"
+        ]
+      ]
+    },
+    {
+      "id": "d09",
+      "skill": "dialogue",
+      "part": "R&W Part 2",
+      "type": "mcq",
+      "speakerA": {
+        "name": "Mia",
+        "ava": "👧",
+        "text": "Should we take our umbrellas today?"
+      },
+      "speakerB": {
+        "name": "Leo",
+        "ava": "👦"
+      },
+      "clue": "Hỏi ý kiến 'Should we...?' (chúng ta có nên...?) liên quan tới ô/dù ('umbrellas') và thời tiết.",
+      "options": [
+        "Mine is blue and yellow.",
+        "Yes, look at those dark clouds!",
+        "I put it in my bedroom.",
+        "It rained yesterday morning."
+      ],
+      "answer": 1,
+      "speakText": "Mia: Should we take our umbrellas today? Leo: Yes, look at those dark clouds!",
+      "trans": "Mia: Hôm nay chúng mình có nên mang ô không? — Leo: Có chứ, nhìn mấy đám mây đen kia kìa!",
+      "why": "Leo đồng ý (<b>Yes</b>) và đưa ra bằng chứng hợp lý cho hiện tại: <b>look at those dark clouds!</b> (nhìn những đám mây đen kia kìa — sắp mưa rồi!).",
+      "wrongReasons": {
+        "0": "Nói màu sắc cái ô, không trả lời nên mang hay không.",
+        "2": "Nói vị trí để ô, không trả lời câu hỏi 'Should we...?'",
+        "3": "Nói trời mưa ngày hôm qua ('yesterday'), không liên quan đến quyết định hôm nay."
+      },
+      "tip": "Nhìn <b>dark clouds</b> (mây đen) là dấu hiệu rất rõ dự đoán sắp mưa (rain) trong bài thi Flyers!",
+      "vocab": [
+        [
+          "umbrella",
+          "cái ô/dù"
+        ],
+        [
+          "dark clouds",
+          "mây đen"
+        ],
+        [
+          "should",
+          "nên"
+        ]
+      ]
+    },
+    {
+      "id": "d10",
+      "skill": "dialogue",
+      "part": "R&W Part 2",
+      "type": "mcq",
+      "speakerA": {
+        "name": "Hugo",
+        "ava": "👦",
+        "text": "I'm so excited! Tomorrow is my birthday party!"
+      },
+      "speakerB": {
+        "name": "Lily",
+        "ava": "👧"
+      },
+      "clue": "Bạn khoe sắp sinh nhật → đáp lại lời chúc mừng vui vẻ!",
+      "options": [
+        "Happy birthday for tomorrow! What time does it start?",
+        "I'm eleven years old too.",
+        "No, I didn't buy any cakes.",
+        "Sorry, I don't know her."
+      ],
+      "answer": 0,
+      "speakText": "Hugo: I'm so excited! Tomorrow is my birthday party! Lily: Happy birthday for tomorrow! What time does it start?",
+      "trans": "Hugo: Tớ hào hứng quá! Ngày mai là tiệc sinh nhật của tớ đấy! — Lily: Chúc mừng sinh nhật trước nhé! Tiệc bắt đầu lúc mấy giờ thế?",
+      "why": "Khi bạn chia sẻ tin vui, câu đáp hay nhất là chúc mừng (<b>Happy birthday for tomorrow!</b>) và hỏi tiếp cho cuộc trò chuyện tự nhiên (<b>What time does it start?</b>).",
+      "wrongReasons": {
+        "1": "Không liên quan trực tiếp đến tin vui tiệc sinh nhật ngày mai.",
+        "2": "Bắt đầu bằng 'No' không hợp với câu cảm thán.",
+        "3": "Nói 'I don't know her' (không quen cô ấy) hoàn toàn vô lý vì Hugo đang nói về bản thân."
+      },
+      "tip": "Trong Part 2, câu đáp chuẩn thường vừa <b>bày tỏ cảm xúc phù hợp</b> vừa <b>nối tiếp chủ đề</b> của bạn mình!",
+      "vocab": [
+        [
+          "excited",
+          "hào hứng"
+        ],
+        [
+          "tomorrow",
+          "ngày mai"
+        ],
+        [
+          "start",
+          "bắt đầu"
+        ]
+      ]
+    },
+    {
+      "id": "d11",
+      "skill": "dialogue",
+      "part": "R&W Part 2",
+      "type": "mcq",
+      "speakerA": {
+        "name": "Helen",
+        "ava": "👧",
+        "text": "Shall I turn off the TV now?"
+      },
+      "speakerB": {
+        "name": "Mum",
+        "ava": "👩"
+      },
+      "clue": "'Shall I...?' dùng để hỏi xin phép / đề nghị mình làm một việc gì đó.",
+      "options": [
+        "The film was really boring.",
+        "Yes, please. It's time for bed.",
+        "I turned it on an hour ago.",
+        "I like watching cartoons."
+      ],
+      "answer": 1,
+      "speakText": "Helen: Shall I turn off the TV now? Mum: Yes, please. It's time for bed.",
+      "trans": "Helen: Con tắt TV bây giờ nhé mẹ? — Mẹ: Ừ, con tắt đi nhé. Đến giờ đi ngủ rồi.",
+      "why": "Với câu đề nghị <b>Shall I...?</b>, đáp án lịch sự và chuẩn nhất là <b>Yes, please</b> (hoặc No, thanks / Not yet).",
+      "wrongReasons": {
+        "0": "Nói về bộ phim chán, không trả lời nên tắt TV lúc này hay không.",
+        "2": "Kể việc bật TV 1 tiếng trước (quá khứ).",
+        "3": "Nói sở thích xem hoạt hình, lạc đề với lời đề nghị."
+      },
+      "tip": "Nhớ mẹo: <b>Shall I ...?</b> (Để con/tớ ... nhé?) → đáp bằng <b>Yes, please / OK, thanks</b>!",
+      "vocab": [
+        [
+          "turn off",
+          "tắt (điện/TV)"
+        ],
+        [
+          "turn on",
+          "bật"
+        ],
+        [
+          "time for bed",
+          "đến giờ đi ngủ"
+        ]
+      ]
+    },
+    {
+      "id": "d12",
+      "skill": "dialogue",
+      "part": "R&W Part 2",
+      "type": "mcq",
+      "speakerA": {
+        "name": "Tom",
+        "ava": "👦",
+        "text": "How far is your house from the school?"
+      },
+      "speakerB": {
+        "name": "Zoe",
+        "ava": "👧"
+      },
+      "clue": "'How far' hỏi về khoảng cách (bao xa?) — khác với 'How long' (bao lâu).",
+      "options": [
+        "I usually ride my bike.",
+        "Only about two kilometres.",
+        "It's got three bedrooms.",
+        "At eight o'clock."
+      ],
+      "answer": 1,
+      "speakText": "Tom: How far is your house from the school? Zoe: Only about two kilometres.",
+      "trans": "Tom: Nhà cậu cách trường bao xa? — Zoe: Chỉ khoảng hai ki-lô-mét thôi.",
+      "why": "<b>How far</b> hỏi khoảng cách nên phải đáp bằng đơn vị đo độ dài: <b>two kilometres</b> (2 km).",
+      "wrongReasons": {
+        "0": "<b>I usually ride my bike</b> trả lời câu hỏi phương tiện ('How do you go to school?').",
+        "2": "Miêu tả số phòng ngủ trong nhà, lạc đề.",
+        "3": "<b>At eight o'clock</b> trả lời giờ giấc ('What time...?')."
+      },
+      "tip": "Phân biệt bộ 3 câu hỏi 'How': <b>How far</b> (km/metres) | <b>How long</b> (minutes/hours) | <b>How often</b> (always/twice a week)!",
+      "vocab": [
+        [
+          "How far...?",
+          "bao xa?"
+        ],
+        [
+          "kilometre",
+          "ki-lô-mét"
+        ],
+        [
+          "ride my bike",
+          "đạp xe"
+        ]
+      ]
+    },
+    {
+      "id": "g01",
+      "skill": "grammar",
+      "part": "R&W Part 4",
+      "type": "mcq",
+      "sentence": "I haven't finished my science project ___ .",
+      "clue": "Nhìn thì Hiện tại hoàn thành phủ định ('haven't finished') và vị trí chỗ trống ở cuối câu!",
+      "options": [
+        "already",
+        "yet",
+        "ever",
+        "since"
+      ],
+      "answer": 1,
+      "speakText": "I haven't finished my science project yet.",
+      "trans": "Tớ vẫn chưa làm xong dự án khoa học của mình.",
+      "why": "Trong câu <b>phủ định</b> thì Hiện tại hoàn thành (<b>haven't + V3</b>) và đứng ở <b>cuối câu</b>, ta dùng <b>yet</b> (vẫn chưa).",
+      "wrongReasons": {
+        "0": "<b>already</b> (đã rồi) dùng trong câu khẳng định, đứng giữa 'have' và V3 (I have already finished).",
+        "2": "<b>ever</b> (đã từng) thường dùng trong câu hỏi 'Have you ever...?' chứ không dùng cuối câu phủ định.",
+        "3": "<b>since</b> (kể từ khi) phải có một mốc thời gian đi ngay phía sau (ví dụ: since Monday)."
+      },
+      "tip": "Công thức vàng Present Perfect: <b>haven't/hasn't + V3 + ... + yet!</b>",
+      "vocab": [
+        [
+          "finish",
+          "hoàn thành"
+        ],
+        [
+          "science project",
+          "dự án khoa học"
+        ],
+        [
+          "yet",
+          "chưa (cuối câu phủ định/hỏi)"
+        ]
+      ]
+    },
+    {
+      "id": "g02",
+      "skill": "grammar",
+      "part": "R&W Part 4",
+      "type": "mcq",
+      "sentence": "Yesterday, while Emma ___ in the park, she found a lost puppy.",
+      "clue": "Một hành động ĐANG diễn ra trong quá khứ thì bị hành động khác ('found') cắt ngang!",
+      "options": [
+        "walks",
+        "walked",
+        "was walking",
+        "is walking"
+      ],
+      "answer": 2,
+      "speakText": "Yesterday, while Emma was walking in the park, she found a lost puppy.",
+      "trans": "Hôm qua, trong khi Emma đang đi dạo trong công viên, bạn ấy đã tìm thấy một chú cún bị lạc.",
+      "why": "Sau từ <b>while</b> (trong khi) với ngữ cảnh quá khứ (<b>Yesterday... found</b>), hành động dài đang diễn ra chia thì <b>Quá khứ tiếp diễn: was/were + V-ing</b> → <b>was walking</b>.",
+      "wrongReasons": {
+        "0": "<b>walks</b> là thì Hiện tại đơn, sai vì có chữ 'Yesterday'.",
+        "1": "<b>walked</b> là Quá khứ đơn, chưa diễn tả được hành động đang diễn ra liên tục sau 'while'.",
+        "3": "<b>is walking</b> là Hiện tại tiếp diễn (now), không khớp với 'Yesterday'."
+      },
+      "tip": "Gặp <b>while + S + was/were + V-ing, S + V2/ed</b> (đang làm việc này thì việc kia xen vào)!",
+      "vocab": [
+        [
+          "while",
+          "trong khi"
+        ],
+        [
+          "lost puppy",
+          "cún con bị lạc"
+        ],
+        [
+          "found",
+          "đã tìm thấy (quá khứ của find)"
+        ]
+      ]
+    },
+    {
+      "id": "g03",
+      "skill": "grammar",
+      "part": "R&W Part 4",
+      "type": "mcq",
+      "sentence": "That's the friendly baker ___ makes the best chocolate cakes in town.",
+      "clue": "Danh từ đứng ngay trước chỗ trống là 'the friendly baker' (người làm bánh — CHỈ NGƯỜI).",
+      "options": [
+        "which",
+        "who",
+        "where",
+        "when"
+      ],
+      "answer": 1,
+      "speakText": "That's the friendly baker who makes the best chocolate cakes in town.",
+      "trans": "Đó là người thợ làm bánh thân thiện, người làm ra những chiếc bánh sô-cô-la ngon nhất thị trấn.",
+      "why": "<b>the friendly baker</b> là danh từ chỉ <b>NGƯỜI</b>, và sau chỗ trống là động từ <b>makes</b> nên ta dùng đại từ quan hệ <b>who</b>.",
+      "wrongReasons": {
+        "0": "<b>which</b> chỉ dùng thay cho vật hoặc con vật, không dùng cho người.",
+        "2": "<b>where</b> dùng thay cho nơi chốn (a shop where...).",
+        "3": "<b>when</b> dùng thay cho thời gian (the day when...)."
+      },
+      "tip": "Bộ 3 mệnh đề quan hệ Flyers: <b>who</b> (người) | <b>which</b> (vật/con vật) | <b>where</b> (nơi chốn)!",
+      "vocab": [
+        [
+          "baker",
+          "thợ làm bánh"
+        ],
+        [
+          "friendly",
+          "thân thiện"
+        ],
+        [
+          "in town",
+          "trong thị trấn"
+        ]
+      ]
+    },
+    {
+      "id": "g04",
+      "skill": "grammar",
+      "part": "R&W Part 4",
+      "type": "mcq",
+      "sentence": "We've lived in this quiet village ___ five years.",
+      "clue": "'five years' (5 năm) là một KHOẢNG thời gian hay một MỐC thời gian?",
+      "options": [
+        "since",
+        "for",
+        "during",
+        "from"
+      ],
+      "answer": 1,
+      "speakText": "We've lived in this quiet village for five years.",
+      "trans": "Chúng tôi đã sống ở ngôi làng yên bình này được 5 năm rồi.",
+      "why": "<b>five years</b> là một <b>khoảng thời gian</b> (bao lâu?) đi với thì Hiện tại hoàn thành (<b>'ve lived</b>), nên dùng <b>for</b>.",
+      "wrongReasons": {
+        "0": "<b>since</b> đi với <b>mốc thời gian</b> bắt đầu (ví dụ: since 2021, since I was six).",
+        "2": "<b>during</b> (trong suốt) đi với danh từ sự kiện (during the holiday), không dùng để đếm số năm đã sống.",
+        "3": "<b>from</b> thường đi thành cặp <b>from ... to ...</b> (từ lúc này đến lúc kia)."
+      },
+      "tip": "Mẹo cực dễ: <b>for</b> + số lượng (for 5 years, for 2 days) | <b>since</b> + mốc (since 2020, since Monday)!",
+      "vocab": [
+        [
+          "village",
+          "ngôi làng"
+        ],
+        [
+          "quiet",
+          "yên bình"
+        ],
+        [
+          "for five years",
+          "được 5 năm"
+        ]
+      ]
+    },
+    {
+      "id": "g05",
+      "skill": "grammar",
+      "part": "R&W Part 4",
+      "type": "mcq",
+      "sentence": "This blue suitcase is much ___ than my red one.",
+      "clue": "Nhìn ngay sau chỗ trống có chữ 'than' (hơn) → phải dùng So sánh hơn!",
+      "options": [
+        "heavy",
+        "heaviest",
+        "heavier",
+        "the heavier"
+      ],
+      "answer": 2,
+      "speakText": "This blue suitcase is much heavier than my red one.",
+      "trans": "Chiếc vali màu xanh này nặng hơn nhiều so với chiếc vali màu đỏ của tớ.",
+      "why": "Có từ <b>than</b> là dấu hiệu của <b>so sánh hơn</b>. Tính từ <b>heavy</b> kết thúc bằng chữ <b>-y</b> nên đổi <b>y → ier</b> thành <b>heavier</b>.",
+      "wrongReasons": {
+        "0": "<b>heavy</b> là tính từ gốc, thiếu đuôi so sánh hơn.",
+        "1": "<b>heaviest</b> là so sánh nhất (dùng 'the heaviest', không đi với 'than').",
+        "3": "Không thêm <b>the</b> trước tính từ so sánh hơn khi có 'than'."
+      },
+      "tip": "Quy tắc đuôi <b>-y</b> trong so sánh: happy → <b>happier / happiest</b>, heavy → <b>heavier / heaviest</b>, easy → <b>easier / easiest</b>!",
+      "vocab": [
+        [
+          "heavy",
+          "nặng"
+        ],
+        [
+          "much heavier",
+          "nặng hơn nhiều"
+        ],
+        [
+          "suitcase",
+          "vali"
+        ]
+      ]
+    },
+    {
+      "id": "g06",
+      "skill": "grammar",
+      "part": "R&W Part 4",
+      "type": "mcq",
+      "sentence": "If it rains tomorrow afternoon, we ___ the cinema instead of the beach.",
+      "clue": "Câu điều kiện loại 1: vế 'If' đang chia hiện tại đơn ('rains')!",
+      "options": [
+        "will visit",
+        "visited",
+        "visiting",
+        "to visit"
+      ],
+      "answer": 0,
+      "speakText": "If it rains tomorrow afternoon, we will visit the cinema instead of the beach.",
+      "trans": "Nếu chiều mai trời mưa, chúng ta sẽ đi rạp chiếu phim thay vì ra bãi biển.",
+      "why": "Câu điều kiện loại 1 diễn tả khả năng có thật ở tương lai: <b>If + S + V(hiện tại đơn), S + will + V(nguyên mẫu)</b> → <b>will visit</b>.",
+      "wrongReasons": {
+        "1": "<b>visited</b> là quá khứ đơn, không khớp với 'tomorrow afternoon'.",
+        "2": "<b>visiting</b> thiếu trợ động từ, không thể đứng làm động từ chính sau 'we'.",
+        "3": "<b>to visit</b> không thể đứng trực tiếp sau chủ ngữ 'we'."
+      },
+      "tip": "Đề rất hay gài bẫy dùng 'will' ngay sau 'if'. Nhớ: vế <b>If</b> chia Hiện tại đơn, vế <b>còn lại</b> dùng <b>will + V</b>!",
+      "vocab": [
+        [
+          "instead of",
+          "thay vì"
+        ],
+        [
+          "cinema",
+          "rạp chiếu phim"
+        ],
+        [
+          "beach",
+          "bãi biển"
+        ]
+      ]
+    },
+    {
+      "id": "g07",
+      "skill": "grammar",
+      "part": "R&W Part 4",
+      "type": "mcq",
+      "sentence": "You ___ wear a helmet when you ride your bike on the busy road.",
+      "clue": "Đội mũ bảo hiểm trên đường đông xe là quy tắc an toàn BẮT BUỘC.",
+      "options": [
+        "must",
+        "might",
+        "couldn't",
+        "needn't"
+      ],
+      "answer": 0,
+      "speakText": "You must wear a helmet when you ride your bike on the busy road.",
+      "trans": "Bạn phải đội mũ bảo hiểm khi đạp xe trên con đường đông đúc.",
+      "why": "<b>must</b> diễn tả điều bắt buộc / quy định an toàn quan trọng. Sau <b>must</b> là động từ nguyên mẫu (<b>wear</b>).",
+      "wrongReasons": {
+        "1": "<b>might</b> chỉ mang nghĩa 'có lẽ' (50/50), không đủ mạnh cho quy tắc an toàn.",
+        "2": "<b>couldn't</b> nghĩa là 'đã không thể' (quá khứ), trái nghĩa hoàn toàn.",
+        "3": "<b>needn't</b> nghĩa là 'không cần phải', sai về ý nghĩa an toàn."
+      },
+      "tip": "Nhớ nhóm động từ khuyết thiếu Flyers: <b>must</b> (phải) | <b>mustn't</b> (cấm) | <b>should</b> (nên) | <b>might</b> (có thể/có lẽ).",
+      "vocab": [
+        [
+          "helmet",
+          "mũ bảo hiểm"
+        ],
+        [
+          "busy road",
+          "đường đông xe"
+        ],
+        [
+          "must",
+          "phải"
+        ]
+      ]
+    },
+    {
+      "id": "g08",
+      "skill": "grammar",
+      "part": "R&W Part 4",
+      "type": "mcq",
+      "sentence": "Our school trip starts ___ Monday morning at half past eight.",
+      "clue": "Khi có thứ trong tuần ('Monday'), dù có thêm 'morning' thì giới từ vẫn theo NGÀY!",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "by"
+      ],
+      "answer": 2,
+      "speakText": "Our school trip starts on Monday morning at half past eight.",
+      "trans": "Chuyến dã ngoại của trường chúng tớ bắt đầu vào sáng thứ Hai lúc 8 giờ 30 phút.",
+      "why": "Ta dùng <b>in</b> cho 'in the morning', NHƯNG hễ có tên <b>ngày/thứ</b> đứng trước (<b>Monday morning</b>) thì luôn phải dùng <b>on</b>!",
+      "wrongReasons": {
+        "0": "<b>in</b> chỉ dùng khi không có thứ/ngày (in the morning, in June, in 2026).",
+        "1": "<b>at</b> dùng cho giờ giấc chính xác (at half past eight) hoặc 'at night / at the weekend'.",
+        "3": "<b>by</b> nghĩa là 'trước/chậm nhất là' hoặc đi bằng phương tiện (by bus)."
+      },
+      "tip": "Thần chú giới từ thời gian: <b>IN</b> năm/tháng/buổi | <b>ON</b> ngày/thứ (kể cả Monday morning!) | <b>AT</b> giờ cụ thể!",
+      "vocab": [
+        [
+          "school trip",
+          "chuyến dã ngoại trường"
+        ],
+        [
+          "half past eight",
+          "8 giờ rưỡi"
+        ],
+        [
+          "Monday morning",
+          "sáng thứ Hai"
+        ]
+      ]
+    },
+    {
+      "id": "g09",
+      "skill": "grammar",
+      "part": "R&W Part 4",
+      "type": "mcq",
+      "sentence": "I looked everywhere, but I couldn't find my glasses ___.",
+      "clue": "Chú ý từ phủ định 'couldn't' (không thể) → cần đại từ bất định đi với câu phủ định!",
+      "options": [
+        "somewhere",
+        "anywhere",
+        "nowhere",
+        "everywhere"
+      ],
+      "answer": 1,
+      "speakText": "I looked everywhere, but I couldn't find my glasses anywhere.",
+      "trans": "Tớ đã tìm khắp nơi, nhưng tớ không thể tìm thấy kính ở bất cứ đâu cả.",
+      "why": "Trong câu <b>phủ định</b> (<b>couldn't</b>), tiếng Anh dùng <b>anywhere</b> (ở bất cứ đâu) chứ không ghép hai từ phủ định liền nhau.",
+      "wrongReasons": {
+        "0": "<b>somewhere</b> (một nơi nào đó) dùng trong câu khẳng định.",
+        "2": "<b>nowhere</b> mang nghĩa phủ định; ghép với 'couldn't' thành phủ định kép (sai ngữ pháp tiếng Anh chuẩn).",
+        "3": "<b>everywhere</b> nghĩa là 'mọi nơi', trái ý câu (đã tìm khắp nơi rồi nhưng không thấy ở đâu)."
+      },
+      "tip": "Mẹo vàng: Câu có <b>not / n't</b> → ưu tiên chọn nhóm <b>any-</b> (anything, anyone, anywhere)!",
+      "vocab": [
+        [
+          "everywhere",
+          "khắp nơi"
+        ],
+        [
+          "anywhere",
+          "bất cứ đâu"
+        ],
+        [
+          "glasses",
+          "cặp kính mắt"
+        ]
+      ]
+    },
+    {
+      "id": "g10",
+      "skill": "grammar",
+      "part": "R&W Part 4",
+      "type": "mcq",
+      "sentence": "The cheetah is ___ land animal in the world.",
+      "clue": "Cụm 'in the world' (nhất trên thế giới) báo hiệu SO SÁNH NHẤT!",
+      "options": [
+        "faster",
+        "fastest",
+        "the fastest",
+        "the most fast"
+      ],
+      "answer": 2,
+      "speakText": "The cheetah is the fastest land animal in the world.",
+      "trans": "Báo săn là loài động vật trên cạn chạy nhanh nhất thế giới.",
+      "why": "<b>fast</b> là tính từ ngắn (1 âm tiết), nên so sánh nhất phải có <b>the</b> + tính từ + <b>-est</b> → <b>the fastest</b>.",
+      "wrongReasons": {
+        "0": "<b>faster</b> là so sánh hơn (phải có 'than').",
+        "1": "<b>fastest</b> bị thiếu mạo từ bắt buộc <b>the</b> đứng phía trước.",
+        "3": "Không bao giờ dùng 'most' với tính từ ngắn như 'fast'."
+      },
+      "tip": "So sánh nhất luôn cần <b>the</b>! Có <b>in the world / in my class / ever</b> → nhớ kiểm tra chữ <b>the</b>!",
+      "vocab": [
+        [
+          "cheetah",
+          "báo săn"
+        ],
+        [
+          "land animal",
+          "động vật trên cạn"
+        ],
+        [
+          "in the world",
+          "trên thế giới"
+        ]
+      ]
+    },
+    {
+      "id": "g11",
+      "skill": "grammar",
+      "part": "R&W Part 4",
+      "type": "mcq",
+      "sentence": "Wait! There aren't ___ chairs for all the guests in the living room.",
+      "clue": "Số lượng ghế có đủ cho tất cả khách không? Danh từ đếm được số nhiều 'chairs'.",
+      "options": [
+        "enough",
+        "too",
+        "much",
+        "a little"
+      ],
+      "answer": 0,
+      "speakText": "Wait! There aren't enough chairs for all the guests in the living room.",
+      "trans": "Khoan đã! Trong phòng khách không có đủ ghế cho tất cả các vị khách.",
+      "why": "<b>enough + danh từ</b> nghĩa là 'đủ cái gì đó' (dùng được cho cả danh từ đếm được số nhiều như <b>chairs</b> lẫn không đếm được).",
+      "wrongReasons": {
+        "1": "<b>too</b> đứng trước tính từ/trạng từ (too big), không đứng thẳng trước danh từ 'chairs'.",
+        "2": "<b>much</b> chỉ đi với danh từ KHÔNG đếm được (much water, much milk), không đi với 'chairs'.",
+        "3": "<b>a little</b> cũng chỉ đi với danh từ không đếm được (a little sugar)."
+      },
+      "tip": "Nhớ vị trí của <b>enough</b>: đứng <b>TRƯỚC danh từ</b> (enough chairs) và <b>SAU tính từ</b> (big enough)!",
+      "vocab": [
+        [
+          "enough",
+          "đủ"
+        ],
+        [
+          "guests",
+          "khách mời"
+        ],
+        [
+          "living room",
+          "phòng khách"
+        ]
+      ]
+    },
+    {
+      "id": "g12",
+      "skill": "grammar",
+      "part": "R&W Part 4",
+      "type": "mcq",
+      "sentence": "We forgot our map, ___ we asked a kind policeman for help.",
+      "clue": "Vế 1 là nguyên nhân (quên bản đồ) → Vế 2 là kết quả (hỏi chú cảnh sát).",
+      "options": [
+        "because",
+        "so",
+        "but",
+        "or"
+      ],
+      "answer": 1,
+      "speakText": "We forgot our map, so we asked a kind policeman for help.",
+      "trans": "Chúng tớ quên mất bản đồ, vì vậy chúng tớ đã hỏi đường một chú cảnh sát tốt bụng.",
+      "why": "<b>so</b> (cho nên / vì vậy) nối <b>Nguyên nhân → Kết quả</b>. Quên bản đồ là nguyên nhân, hỏi cảnh sát là kết quả.",
+      "wrongReasons": {
+        "0": "<b>because</b> đứng trước nguyên nhân (We asked for help <b>because</b> we forgot our map).",
+        "2": "<b>but</b> nối 2 ý trái ngược nhau, ở đây hai ý thuận chiều nguyên nhân-kết quả.",
+        "3": "<b>or</b> diễn tả sự lựa chọn (hoặc là)."
+      },
+      "tip": "Công thức không bao giờ sai: <b>Nguyên nhân + SO + Kết quả</b> | <b>Kết quả + BECAUSE + Nguyên nhân</b>!",
+      "vocab": [
+        [
+          "forgot",
+          "đã quên (forget)"
+        ],
+        [
+          "policeman",
+          "chú cảnh sát"
+        ],
+        [
+          "kind",
+          "tốt bụng"
+        ]
+      ]
+    },
+    {
+      "id": "g13",
+      "skill": "grammar",
+      "part": "R&W Part 5",
+      "type": "mcq",
+      "sentence": "My aunt loves ___ photographs of wild birds in the forest.",
+      "clue": "Sau động từ chỉ sở thích 'love / like / enjoy' ta dùng dạng động từ nào?",
+      "options": [
+        "take",
+        "took",
+        "taking",
+        "taken"
+      ],
+      "answer": 2,
+      "speakText": "My aunt loves taking photographs of wild birds in the forest.",
+      "trans": "Dì của tớ rất thích chụp ảnh các loài chim hoang dã trong khu rừng.",
+      "why": "Sau động từ <b>love</b> (cũng như like, enjoy, don't mind), ta dùng dạng <b>V-ing</b>: <b>taking photographs</b>.",
+      "wrongReasons": {
+        "0": "<b>take</b> nguyên mẫu không đi trực tiếp sau 'loves' (nếu muốn dùng thì phải có 'to take').",
+        "1": "<b>took</b> là quá khứ đơn, sai cấu trúc sau 'loves'.",
+        "3": "<b>taken</b> là phân từ 3 (V3), chỉ dùng trong thì hoàn thành hoặc bị động."
+      },
+      "tip": "Nhớ cụm cố định Flyers: <b>take a photo / photograph</b> (chụp ảnh) và sau <b>love/enjoy/good at</b> → luôn cộng <b>V-ing</b>!",
+      "vocab": [
+        [
+          "take photographs",
+          "chụp ảnh"
+        ],
+        [
+          "wild birds",
+          "chim hoang dã"
+        ],
+        [
+          "forest",
+          "khu rừng"
+        ]
+      ]
+    },
+    {
+      "id": "g14",
+      "skill": "grammar",
+      "part": "R&W Part 4",
+      "type": "mcq",
+      "sentence": "You like strawberry ice cream, ___ you?",
+      "clue": "Đây là câu hỏi đuôi (Tag Question): vế trước khẳng định 'like' (Hiện tại đơn)!",
+      "options": [
+        "do",
+        "don't",
+        "aren't",
+        "didn't"
+      ],
+      "answer": 1,
+      "speakText": "You like strawberry ice cream, don't you?",
+      "trans": "Bạn thích kem dâu tây, đúng không?",
+      "why": "Quy tắc câu hỏi đuôi: vế trước <b>khẳng định</b> (<b>You like</b> — động từ thường, thì hiện tại đơn, chủ ngữ You) → đuôi <b>phủ định</b> mượn trợ động từ <b>don't you?</b>",
+      "wrongReasons": {
+        "0": "<b>do</b> là khẳng định, sai vì vế trước cũng khẳng định (trái quy tắc ngược dấu).",
+        "2": "<b>aren't</b> chỉ dùng khi vế trước có động từ 'are' (You are happy, aren't you?).",
+        "3": "<b>didn't</b> là quá khứ đơn, còn 'like' đang ở hiện tại đơn."
+      },
+      "tip": "Quy tắc 2 giây cho Tag Question: <b>Khẳng định (+) → Phủ định (-)</b> và giữ nguyên đúng thì của vế đầu!",
+      "vocab": [
+        [
+          "strawberry",
+          "dâu tây"
+        ],
+        [
+          "ice cream",
+          "kem"
+        ],
+        [
+          "don't you?",
+          "đúng không?"
+        ]
+      ]
+    },
+    {
+      "id": "g15",
+      "skill": "grammar",
+      "part": "R&W Part 4",
+      "type": "mcq",
+      "sentence": "Look at those grey clouds! It ___ rain soon.",
+      "clue": "Dự đoán tương lai CÓ BẰNG CHỨNG ngay trước mắt ('Look at those grey clouds!').",
+      "options": [
+        "is going to",
+        "was",
+        "has",
+        "used to"
+      ],
+      "answer": 0,
+      "speakText": "Look at those grey clouds! It is going to rain soon.",
+      "trans": "Nhìn những đám mây xám kia kìa! Trời sắp mưa rồi đấy.",
+      "why": "Khi dự đoán một việc sắp xảy ra có <b>bằng chứng rõ ràng ở hiện tại</b> (mây xám đầy trời), tiếng Anh ưu tiên cấu trúc <b>be going to + V</b> → <b>is going to rain</b>.",
+      "wrongReasons": {
+        "1": "<b>was</b> là quá khứ, không đi với 'rain soon' (sắp mưa).",
+        "2": "<b>has</b> đi với V3 (rained), không đi với 'rain'.",
+        "3": "<b>used to</b> nghĩa là 'đã từng làm trong quá khứ', sai nghĩa hoàn toàn."
+      },
+      "tip": "Mẹo phân biệt: Thấy <b>Look!</b> + bằng chứng ngay trước mắt → chọn <b>is/am/are going to + V</b>!",
+      "vocab": [
+        [
+          "grey clouds",
+          "mây xám"
+        ],
+        [
+          "soon",
+          "chẳng bao lâu nữa / sắp"
+        ],
+        [
+          "be going to",
+          "sắp sửa"
+        ]
+      ]
+    },
+    {
+      "id": "g16",
+      "skill": "grammar",
+      "part": "R&W Part 4",
+      "type": "mcq",
+      "sentence": "Please don't go outside ___ you put on your warm coat.",
+      "clue": "Liên từ chỉ thời gian: đừng ra ngoài CHO ĐẾN KHI con mặc áo ấm vào.",
+      "options": [
+        "until",
+        "during",
+        "ago",
+        "since"
+      ],
+      "answer": 0,
+      "speakText": "Please don't go outside until you put on your warm coat.",
+      "trans": "Làm ơn đừng đi ra ngoài cho đến khi con mặc áo khoác ấm vào nhé.",
+      "why": "<b>until</b> (cho đến khi) ghép cực chuẩn với câu mệnh lệnh phủ định <b>don't go outside</b> để nhấn mạnh điều kiện thời gian phải làm xong trước.",
+      "wrongReasons": {
+        "1": "<b>during</b> (trong suốt) phải đi kèm 1 danh từ (during the winter), không đi với cả mệnh đề 'you put on...'.",
+        "2": "<b>ago</b> (cách đây) đứng cuối câu quá khứ đơn (two days ago).",
+        "3": "<b>since</b> nghĩa là 'kể từ khi' hoặc 'bởi vì', không hợp nghĩa dặn dò ở đây."
+      },
+      "tip": "Gặp cặp <b>don't ... until ...</b> hoặc <b>wait until ...</b> (chờ cho đến khi) là cặp cực hay ra trong Flyers!",
+      "vocab": [
+        [
+          "until",
+          "cho đến khi"
+        ],
+        [
+          "put on",
+          "mặc vào"
+        ],
+        [
+          "warm coat",
+          "áo khoác ấm"
+        ]
+      ]
+    },
+    {
+      "id": "l01",
+      "skill": "listening",
+      "part": "Listening Part 4",
+      "type": "mcq",
+      "prompt": "Which jacket did Oliver decide to buy?",
+      "audioScript": "Mum: Oliver, do you want that red jacket? Oliver: No, Mum, it's too small. I really like the blue one, but it's very expensive. Mum: Look! This green jacket is half price and it looks great on you. Oliver: Wow, brilliant! Let's get the green one then.",
+      "clue": "Hãy nghe kỹ chiếc áo cuối cùng Oliver đồng ý mua ('Let's get the ... one') — đừng bị lừa bởi màu đỏ hay màu xanh!",
+      "options": [
+        "The red jacket",
+        "The blue jacket",
+        "The green jacket",
+        "The yellow jacket"
+      ],
+      "optEmoji": [
+        "🟥",
+        "🟦",
+        "🟩",
+        "🟨"
+      ],
+      "answer": 2,
+      "speakText": "Oliver, do you want that red jacket? No, Mum, it's too small. I really like the blue one, but it's very expensive. Look! This green jacket is half price and it looks great on you. Wow, brilliant! Let's get the green one then.",
+      "trans": "Mẹ: Oliver, con có muốn chiếc áo khoác đỏ kia không? — Oliver: Không mẹ ơi, nó chật quá. Con thích cái màu xanh dương lắm nhưng đắt quá. — Mẹ: Nhìn này! Cái màu xanh lá đang giảm một nửa giá và mặc lên đẹp lắm. — Oliver: Ôi tuyệt quá! Vậy mình lấy cái xanh lá nhé.",
+      "why": "Trong Listening Part 4, người nói thường nhắc đến cả 3 phương án. Chiếc được chọn cuối cùng là <b>the green jacket</b> (giảm nửa giá — <b>half price</b>).",
+      "wrongReasons": {
+        "0": "Chiếc màu <b>đỏ</b> bị chê là chật quá (<b>too small</b>).",
+        "1": "Chiếc màu <b>xanh dương</b> Oliver thích nhưng bị loại vì quá đắt (<b>very expensive</b>).",
+        "3": "Chiếc màu <b>vàng</b> hoàn toàn không được nhắc tới trong đoạn nghe."
+      },
+      "tip": "Bẫy kinh điển Listening Flyers: <b>Món đồ được nhắc ĐẦU TIÊN hiếm khi là đáp án!</b> Hãy nghe tới câu chốt cuối cùng!",
+      "vocab": [
+        [
+          "half price",
+          "giảm nửa giá"
+        ],
+        [
+          "expensive",
+          "đắt tiền"
+        ],
+        [
+          "brilliant",
+          "tuyệt vời"
+        ]
+      ]
+    },
+    {
+      "id": "l02",
+      "skill": "listening",
+      "part": "Listening Part 4",
+      "type": "mcq",
+      "prompt": "What time does the train to London leave?",
+      "audioScript": "Excuse me, does the train to London leave at nine fifteen? Oh no, that one is the bus. The train used to leave at nine thirty, but today it's leaving fifteen minutes later, at nine forty-five.",
+      "clue": "Nghe thật kỹ 3 mốc giờ: 9:15 (xe buýt), 9:30 (giờ cũ), và giờ MỚI hôm nay (+15 phút)!",
+      "options": [
+        "9:15",
+        "9:30",
+        "9:45",
+        "10:00"
+      ],
+      "optEmoji": [
+        "🕘",
+        "🕤",
+        "🕘",
+        "🕙"
+      ],
+      "answer": 2,
+      "speakText": "Excuse me, does the train to London leave at nine fifteen? Oh no, that one is the bus. The train used to leave at nine thirty, but today it's leaving fifteen minutes later, at nine forty-five.",
+      "trans": "Xin lỗi, tàu đi London khởi hành lúc 9 giờ 15 ạ? — Ồ không, giờ đó là xe buýt. Tàu trước đây chạy lúc 9 giờ 30, nhưng hôm nay sẽ muộn hơn 15 phút, lúc 9 giờ 45.",
+      "why": "Người nói khẳng định rõ tàu hôm nay khởi hành lúc <b>nine forty-five (9:45)</b> — muộn hơn 15 phút so với 9:30.",
+      "wrongReasons": {
+        "0": "<b>9:15</b> là giờ của <b>xe buýt (the bus)</b>, không phải tàu hỏa!",
+        "1": "<b>9:30</b> là giờ cũ trước đây (<b>used to leave</b>), không phải hôm nay.",
+        "3": "<b>10:00</b> không hề xuất hiện trong đoạn nghe."
+      },
+      "tip": "Trong Listening, cứ nghe thấy <b>but today... / fifteen minutes later...</b> là phải giương tai lên vì đó chính là đáp án!",
+      "vocab": [
+        [
+          "train",
+          "tàu hỏa"
+        ],
+        [
+          "used to",
+          "trước đây từng"
+        ],
+        [
+          "fifteen minutes later",
+          "muộn hơn 15 phút"
+        ]
+      ]
+    },
+    {
+      "id": "l03",
+      "skill": "listening",
+      "part": "Listening Part 4",
+      "type": "mcq",
+      "prompt": "Where did Harry leave his camera?",
+      "audioScript": "Oh no, Mum, I can't find my camera! Did you leave it in the car, Harry? No, I remember taking photos of the monkeys at the zoo. Wait... I put it inside my blue rucksack when we sat near the waterfall! Let's check my bag.",
+      "clue": "Chiếc máy ảnh cuối cùng được Harry cất vào bên trong thứ gì?",
+      "options": [
+        "In the car",
+        "On a bench near the monkeys",
+        "Inside his blue rucksack",
+        "At the school"
+      ],
+      "optEmoji": [
+        "🚗",
+        "🐒",
+        "🎒",
+        "🏫"
+      ],
+      "answer": 2,
+      "speakText": "Oh no, Mum, I can't find my camera! Did you leave it in the car, Harry? No, I remember taking photos of the monkeys at the zoo. Wait, I put it inside my blue rucksack when we sat near the waterfall! Let's check my bag.",
+      "trans": "Harry: Ôi không mẹ ơi, con không tìm thấy máy ảnh! — Mẹ: Con để quên trong ô tô à? — Harry: Không ạ, con nhớ có chụp ảnh khỉ ở sở thú. Khoan đã... con đã bỏ nó vào trong chiếc ba lô xanh lúc ngồi gần thác nước!",
+      "why": "Câu chốt của Harry nói rõ: <b>I put it inside my blue rucksack</b> (bỏ vào trong chiếc ba lô xanh dương).",
+      "wrongReasons": {
+        "0": "Harry đã phủ nhận (<b>No</b>) không để quên trong ô tô.",
+        "1": "Chỉ nhớ đã chụp ảnh khỉ ở đó, không nói để quên trên ghế đá.",
+        "3": "Trường học không được nhắc tới trong đoạn hội thoại."
+      },
+      "tip": "Khi nghe thấy từ <b>Wait... I remember...</b> → thông tin ngay sau đó chính là đáp án đúng!",
+      "vocab": [
+        [
+          "camera",
+          "máy ảnh"
+        ],
+        [
+          "waterfall",
+          "thác nước"
+        ],
+        [
+          "remember",
+          "nhớ ra"
+        ]
+      ]
+    },
+    {
+      "id": "l04",
+      "skill": "listening",
+      "part": "Listening Part 4",
+      "type": "mcq",
+      "prompt": "How will Sophia travel to her grandma's house tomorrow?",
+      "audioScript": "I usually go to Grandma's house by train, because her village is quite far. Sometimes Dad drives us there in the car. Tomorrow, there are no trains, so we're taking the ferry across the river! That will be so exciting.",
+      "clue": "Hãy nghe từ khóa sau 'Tomorrow, there are no trains, so...' (ngày mai không có tàu nên đi bằng gì?).",
+      "options": [
+        "By train",
+        "By car",
+        "By ferry",
+        "By bicycle"
+      ],
+      "optEmoji": [
+        "🚆",
+        "🚗",
+        "⛴️",
+        "🚲"
+      ],
+      "answer": 2,
+      "speakText": "I usually go to Grandma's house by train, because her village is quite far. Sometimes Dad drives us there in the car. Tomorrow, there are no trains, so we're taking the ferry across the river! That will be so exciting.",
+      "trans": "Mình thường đi tàu đến nhà bà vì làng bà khá xa. Đôi khi bố lái ô tô chở cả nhà. Ngày mai không có tàu nên chúng mình sẽ đi phà qua sông! Hào hứng quá đi mất.",
+      "why": "Đáp án đúng là <b>by ferry</b> (bằng phà) vì ngày mai không có tàu (<b>no trains, so we're taking the ferry</b>).",
+      "wrongReasons": {
+        "0": "<b>by train</b> là cách đi bình thường (usually), nhưng ngày mai không có tàu.",
+        "1": "<b>by car</b> là thỉnh thoảng (sometimes), không phải kế hoạch ngày mai.",
+        "3": "<b>by bicycle</b> không hề được nhắc tới."
+      },
+      "tip": "Phân biệt kỹ trạng từ tần suất: <b>usually / sometimes</b> (thói quen) ≠ <b>tomorrow</b> (câu hỏi đang hỏi!).",
+      "vocab": [
+        [
+          "ferry",
+          "chiếc phà"
+        ],
+        [
+          "across the river",
+          "băng qua sông"
+        ],
+        [
+          "quite far",
+          "khá xa"
+        ]
+      ]
+    },
+    {
+      "id": "l05",
+      "skill": "listening",
+      "part": "Listening Part 4",
+      "type": "mcq",
+      "prompt": "What is Emma's brother's job?",
+      "audioScript": "My older brother, Ben, always loved fixing old bicycles when he was a child. Everyone thought he'd become a mechanic. He studied really hard, and now he works at the city hospital helping sick animals—oh wait, no, he helps people as a dentist!",
+      "clue": "Lắng nghe câu đính chính cuối cùng về nghề thật sự của anh trai Ben!",
+      "options": [
+        "A mechanic",
+        "A vet",
+        "A dentist",
+        "A pilot"
+      ],
+      "optEmoji": [
+        "🔧",
+        "🐾",
+        "🦷",
+        "👨‍✈️"
+      ],
+      "answer": 2,
+      "speakText": "My older brother, Ben, always loved fixing old bicycles when he was a child. Everyone thought he'd become a mechanic. He studied really hard, and now he works at the city hospital helping sick animals, oh wait, no, he helps people as a dentist!",
+      "trans": "Anh trai tớ, Ben, hồi bé rất thích sửa xe đạp cũ. Ai cũng nghĩ anh sẽ làm thợ máy. Anh học rất chăm, và giờ anh làm ở bệnh viện thành phố chữa cho động vật—à khoan không phải, anh giúp mọi người với nghề nha sĩ!",
+      "why": "Emma tự sửa lời ngay cuối câu: <b>oh wait, no, he helps people as a dentist!</b> nên đáp án chính xác là <b>A dentist</b> (nha sĩ).",
+      "wrongReasons": {
+        "0": "Mọi người chỉ *nghĩ* anh sẽ làm <b>mechanic</b>, không phải nghề hiện tại.",
+        "1": "Emma lỡ miệng nói động vật (<b>vet</b>) rồi tự đính chính ngay 'oh wait, no'.",
+        "3": "<b>pilot</b> không xuất hiện trong bài nghe."
+      },
+      "tip": "Bài nghe Flyers rất khoái kiểu nói lỡ rồi sửa lại ('oh wait, no / I mean...'). Nghe hết câu mới chọn nhé!",
+      "vocab": [
+        [
+          "fix",
+          "sửa chữa"
+        ],
+        [
+          "dentist",
+          "nha sĩ"
+        ],
+        [
+          "hospital",
+          "bệnh viện"
+        ]
+      ]
+    },
+    {
+      "id": "l06",
+      "skill": "listening",
+      "part": "Listening Part 2",
+      "type": "mcq",
+      "prompt": "How much did David pay for his concert ticket?",
+      "audioScript": "The ticket for the rock concert normally costs twenty pounds. I was lucky because I'm under twelve, so I got a student discount and paid twelve pounds fifty!",
+      "clue": "Bắt lấy con số David thực sự phải trả sau khi giảm giá học sinh ('student discount').",
+      "options": [
+        "£10.00",
+        "£12.50",
+        "£15.00",
+        "£20.00"
+      ],
+      "optEmoji": [
+        "💷",
+        "💷",
+        "💷",
+        "💷"
+      ],
+      "answer": 1,
+      "speakText": "The ticket for the rock concert normally costs twenty pounds. I was lucky because I'm under twelve, so I got a student discount and paid twelve pounds fifty!",
+      "trans": "Vé xem buổi hòa nhạc rock bình thường giá 20 bảng. Mình may mắn vì dưới 12 tuổi nên được giảm giá học sinh và chỉ trả 12 bảng 50 xu!",
+      "why": "Câu chốt nói rõ <b>paid twelve pounds fifty</b> = <b>£12.50</b>.",
+      "wrongReasons": {
+        "0": "<b>£10.00</b> không được nhắc tới.",
+        "2": "<b>£15.00</b> không được nhắc tới (dễ nhầm giữa 'fifty' và 'fifteen'!).",
+        "3": "<b>£20.00</b> là giá bình thường (<b>normally costs</b>), không phải số David trả."
+      },
+      "tip": "Siêu bẫy phát âm số: <b>fifteen (15)</b> nhấn âm sau | <b>fifty (50)</b> nhấn âm đầu! Đừng nhầm 12.15 và 12.50 nhé!",
+      "vocab": [
+        [
+          "normally",
+          "thông thường"
+        ],
+        [
+          "discount",
+          "giảm giá"
+        ],
+        [
+          "concert",
+          "buổi hòa nhạc"
+        ]
+      ]
+    },
+    {
+      "id": "l07",
+      "skill": "listening",
+      "part": "Listening Part 4",
+      "type": "mcq",
+      "prompt": "Which animal did Lily draw for the art competition?",
+      "audioScript": "I started drawing a swan on a lake, but it didn't look very good. My teacher suggested an octopus with eight funny arms, so I drew that in purple and orange! I think the judges loved it.",
+      "clue": "Con vật nào Lily vẽ với 8 cánh tay vui nhộn ('eight funny arms')?",
+      "options": [
+        "A swan",
+        "An eagle",
+        "An octopus",
+        "A camel"
+      ],
+      "optEmoji": [
+        "🦢",
+        "🦅",
+        "🐙",
+        "🐪"
+      ],
+      "answer": 2,
+      "speakText": "I started drawing a swan on a lake, but it didn't look very good. My teacher suggested an octopus with eight funny arms, so I drew that in purple and orange! I think the judges loved it.",
+      "trans": "Ban đầu tớ vẽ một con thiên nga trên hồ nhưng trông không đẹp lắm. Cô giáo gợi ý vẽ bạch tuộc có tám cái tay ngộ nghĩnh, nên tớ đã vẽ nó bằng màu tím và cam! Tớ nghĩ ban giám khảo thích lắm.",
+      "why": "Lily bỏ bức thiên nga và vẽ <b>an octopus</b> (bạch tuộc) — khớp với mô tả <b>eight funny arms</b>.",
+      "wrongReasons": {
+        "0": "<b>A swan</b> là hình định vẽ ban đầu nhưng đã bỏ (<b>didn't look very good</b>).",
+        "1": "<b>An eagle</b> (đại bàng) không được nhắc tới.",
+        "3": "<b>A camel</b> (lạc đà) không được nhắc tới."
+      },
+      "tip": "Cụm từ Flyers chỉ sự thay đổi kế hoạch: <b>I started ... but ... so I ...</b>",
+      "vocab": [
+        [
+          "octopus",
+          "con bạch tuộc"
+        ],
+        [
+          "competition",
+          "cuộc thi"
+        ],
+        [
+          "judge",
+          "ban giám khảo"
+        ]
+      ]
+    },
+    {
+      "id": "l08",
+      "skill": "listening",
+      "part": "Listening Part 4",
+      "type": "mcq",
+      "prompt": "What is the weather like on Saturday afternoon?",
+      "audioScript": "Listen to the weekend forecast. Saturday morning will be sunny and warm, perfect for football. However, in the afternoon, strong winds and heavy rain will arrive. Sunday will be foggy in the morning.",
+      "clue": "Chú ý buổi chiều Thứ Bảy ('in the afternoon') sau chữ 'However' (tuy nhiên)!",
+      "options": [
+        "Sunny and warm",
+        "Windy and rainy",
+        "Foggy and cold",
+        "Snowy"
+      ],
+      "optEmoji": [
+        "☀️",
+        "🌧️",
+        "🌫️",
+        "❄️"
+      ],
+      "answer": 1,
+      "speakText": "Listen to the weekend forecast. Saturday morning will be sunny and warm, perfect for football. However, in the afternoon, strong winds and heavy rain will arrive. Sunday will be foggy in the morning.",
+      "trans": "Bản tin thời tiết cuối tuần. Sáng thứ Bảy trời nắng ấm, rất hợp đá bóng. Tuy nhiên, vào buổi chiều sẽ có gió mạnh và mưa lớn. Sáng Chủ nhật sẽ có sương mù.",
+      "why": "Đề hỏi <b>Saturday afternoon</b>. Câu nói rõ <b>strong winds and heavy rain</b> → <b>Windy and rainy</b>.",
+      "wrongReasons": {
+        "0": "<b>Sunny and warm</b> là buổi <b>sáng</b> thứ Bảy (morning), không phải buổi chiều.",
+        "2": "<b>Foggy</b> là buổi sáng Chủ nhật (Sunday morning).",
+        "3": "<b>Snowy</b> (có tuyết) không được nhắc tới."
+      },
+      "tip": "Luôn kiểm tra kỹ <b>thứ (Saturday/Sunday)</b> và <b>buổi (morning/afternoon)</b> khi nghe dự báo thời tiết!",
+      "vocab": [
+        [
+          "forecast",
+          "dự báo thời tiết"
+        ],
+        [
+          "heavy rain",
+          "mưa lớn"
+        ],
+        [
+          "foggy",
+          "có sương mù"
+        ]
+      ]
+    },
+    {
+      "id": "l09",
+      "skill": "listening",
+      "part": "Listening Part 2",
+      "type": "mcq",
+      "prompt": "Which floor is the toy department on?",
+      "audioScript": "Welcome to Sun Valley Department Store. Today, books and magazines are on the first floor. Sports clothes are on the second floor, and if you want games and toys, please take the lift to the third floor.",
+      "clue": "Nghe xem 'games and toys' (trò chơi & đồ chơi) nằm ở tầng thứ mấy ('take the lift to...')!",
+      "options": [
+        "The ground floor",
+        "The first floor",
+        "The second floor",
+        "The third floor"
+      ],
+      "optEmoji": [
+        "0️⃣",
+        "1️⃣",
+        "2️⃣",
+        "3️⃣"
+      ],
+      "answer": 3,
+      "speakText": "Welcome to Sun Valley Department Store. Today, books and magazines are on the first floor. Sports clothes are on the second floor, and if you want games and toys, please take the lift to the third floor.",
+      "trans": "Chào mừng tới trung tâm thương mại Sun Valley. Sách và tạp chí ở tầng 1. Quần áo thể thao ở tầng 2, còn nếu bạn muốn mua trò chơi và đồ chơi, vui lòng đi thang máy lên tầng 3.",
+      "why": "Thông báo chốt rõ: <b>games and toys ... to the third floor</b> (tầng 3).",
+      "wrongReasons": {
+        "0": "<b>ground floor</b> (tầng trệt) không được nhắc tới.",
+        "1": "<b>first floor</b> (tầng 1) là khu sách và tạp chí (<b>books and magazines</b>).",
+        "2": "<b>second floor</b> (tầng 2) là quần áo thể thao (<b>sports clothes</b>)."
+      },
+      "tip": "Ghi nhớ từ Anh-Anh: <b>lift</b> = thang máy (elevator) | <b>ground floor</b> = tầng trệt | <b>third floor</b> = tầng ba.",
+      "vocab": [
+        [
+          "department store",
+          "trung tâm thương mại"
+        ],
+        [
+          "lift",
+          "thang máy"
+        ],
+        [
+          "third floor",
+          "tầng 3"
+        ]
+      ]
+    },
+    {
+      "id": "l10",
+      "skill": "listening",
+      "part": "Listening Part 4",
+      "type": "mcq",
+      "prompt": "What did Katy put in her picnic basket?",
+      "audioScript": "I wanted to make egg sandwiches for our picnic, but we didn't have any eggs. So I made cheese sandwiches instead, and I packed some biscuits and orange juice too.",
+      "clue": "Katy KHÔNG có trứng ('didn't have any eggs') → cuối cùng bạn ấy làm bánh mì kẹp gì?",
+      "options": [
+        "Egg sandwiches",
+        "Cheese sandwiches and biscuits",
+        "Pizza and cola",
+        "Fruit salad only"
+      ],
+      "optEmoji": [
+        "🥚",
+        "🧀",
+        "🍕",
+        "🥗"
+      ],
+      "answer": 1,
+      "speakText": "I wanted to make egg sandwiches for our picnic, but we didn't have any eggs. So I made cheese sandwiches instead, and I packed some biscuits and orange juice too.",
+      "trans": "Tớ muốn làm bánh mì kẹp trứng cho buổi dã ngoại nhưng nhà hết trứng rồi. Nên tớ đã làm bánh mì kẹp phô mai thay thế, và tớ cũng gói thêm ít bánh quy với nước cam nữa.",
+      "why": "Đáp án đúng là <b>Cheese sandwiches and biscuits</b> — khớp với câu chốt <b>made cheese sandwiches instead, and packed some biscuits</b>.",
+      "wrongReasons": {
+        "0": "<b>egg sandwiches</b> là món định làm nhưng nhà hết trứng (<b>didn't have any eggs</b>).",
+        "2": "Pizza và nước ngọt có ga không được nhắc đến.",
+        "3": "Salad trái cây không xuất hiện trong bài nghe."
+      },
+      "tip": "Cụm từ vàng báo hiệu sự thay đổi: <b>wanted to ..., but ... So I ... instead!</b>",
+      "vocab": [
+        [
+          "picnic basket",
+          "giỏ dã ngoại"
+        ],
+        [
+          "instead",
+          "thay vào đó"
+        ],
+        [
+          "biscuits",
+          "bánh quy"
+        ]
+      ]
+    },
+    {
+      "id": "b01",
+      "skill": "builder",
+      "part": "Writing & Syntax",
+      "type": "builder",
+      "viPrompt": "Hôm qua chúng tớ đã đi thăm bảo tàng khoa học.",
+      "clue": "Thứ tự chuẩn: Chủ ngữ (We) + Động từ quá khứ (visited) + Tân ngữ (the science museum) + Thời gian (yesterday).",
+      "tokens": [
+        "We",
+        "visited",
+        "the",
+        "science",
+        "museum",
+        "yesterday"
+      ],
+      "answerText": "We visited the science museum yesterday",
+      "extraTokens": [
+        "visit"
+      ],
+      "trans": "Hôm qua chúng tớ đã đi thăm bảo tàng khoa học.",
+      "why": "Trong tiếng Anh, trật tự câu trần thuật chuẩn là: <b>Chủ ngữ (We) + V2/ed (visited) + Cụm danh từ (the science museum) + Trạng từ thời gian cuối câu (yesterday)</b>.",
+      "wrongReasons": {
+        "0": "Không dùng <b>visit</b> nguyên mẫu vì có dấu hiệu quá khứ <b>yesterday</b>.",
+        "1": "Trong tiếng Anh, tính từ phụ/danh từ phụ (<b>science</b>) luôn đứng <b>TRƯỚC</b> danh từ chính (<b>museum</b>), ngược với tiếng Việt (bảo tàng khoa học)!"
+      },
+      "tip": "Mẹo vàng cho bé Việt: <b>danh từ ngược, thời gian cuối câu!</b> (bảo tàng khoa học → <i>science museum</i>).",
+      "vocab": [
+        [
+          "visited",
+          "đã thăm"
+        ],
+        [
+          "science museum",
+          "bảo tàng khoa học"
+        ],
+        [
+          "yesterday",
+          "hôm qua"
+        ]
+      ]
+    },
+    {
+      "id": "b02",
+      "skill": "builder",
+      "part": "Writing & Syntax",
+      "type": "builder",
+      "viPrompt": "Bạn đã từng cưỡi lạc đà trên sa mạc chưa?",
+      "clue": "Câu hỏi trải nghiệm (Hiện tại hoàn thành): Have + you + ever + V3 (ridden) + ... ?",
+      "tokens": [
+        "Have",
+        "you",
+        "ever",
+        "ridden",
+        "a",
+        "camel",
+        "in",
+        "the",
+        "desert?"
+      ],
+      "answerText": "Have you ever ridden a camel in the desert?",
+      "extraTokens": [
+        "ride"
+      ],
+      "trans": "Bạn đã từng cưỡi lạc đà trên sa mạc chưa?",
+      "why": "Công thức câu hỏi Hiện tại hoàn thành: <b>Have + S (you) + ever + V3 (ridden) + Tân ngữ (a camel) + Nơi chốn (in the desert)?</b>",
+      "wrongReasons": {
+        "0": "Phải dùng V3 <b>ridden</b> (ride – rode – ridden), không dùng <b>ride</b> nguyên mẫu sau 'Have you ever'.",
+        "1": "Chữ <b>ever</b> luôn đứng giữa chủ ngữ <b>you</b> và phân từ <b>ridden</b>."
+      },
+      "tip": "Học thuộc cụm cực hay thi Flyers: <b>Have you ever + V3...?</b> (Bạn đã từng ... chưa?)",
+      "vocab": [
+        [
+          "ridden",
+          "đã cưỡi (V3 của ride)"
+        ],
+        [
+          "camel",
+          "con lạc đà"
+        ],
+        [
+          "desert",
+          "sa mạc"
+        ]
+      ]
+    },
+    {
+      "id": "b03",
+      "skill": "builder",
+      "part": "Writing & Syntax",
+      "type": "builder",
+      "viPrompt": "Đây là cuốn sách thú vị nhất mà tớ từng đọc.",
+      "clue": "So sánh nhất tính từ dài: This is + the most interesting + book + I have ever read.",
+      "tokens": [
+        "This",
+        "is",
+        "the",
+        "most",
+        "interesting",
+        "book",
+        "I've",
+        "ever",
+        "read"
+      ],
+      "answerText": "This is the most interesting book I've ever read",
+      "extraTokens": [
+        "more"
+      ],
+      "trans": "Đây là cuốn sách thú vị nhất mà tớ từng đọc.",
+      "why": "<b>interesting</b> là tính từ dài (3 âm tiết) nên so sánh nhất là <b>the most interesting + book</b>, theo sau là mệnh đề trải nghiệm <b>I've ever read</b>.",
+      "wrongReasons": {
+        "0": "Không dùng <b>more</b> (so sánh hơn) khi muốn nói 'nhất' cùng cụm 'I've ever read'.",
+        "1": "Đừng quên chữ <b>the</b> ngay trước <b>most interesting</b>!"
+      },
+      "tip": "Combo ghi điểm cao ở Speaking & Writing Flyers: <b>the most [adj] [noun] I've ever [V3]!</b>",
+      "vocab": [
+        [
+          "interesting",
+          "thú vị"
+        ],
+        [
+          "the most",
+          "nhất (tính từ dài)"
+        ],
+        [
+          "I've ever read",
+          "tớ từng đọc"
+        ]
+      ]
+    },
+    {
+      "id": "b04",
+      "skill": "builder",
+      "part": "Writing & Syntax",
+      "type": "builder",
+      "viPrompt": "Tối mai trời có lẽ sẽ có tuyết rơi.",
+      "clue": "Cấu trúc dự đoán với 'might' (có lẽ): It + might + snow + tomorrow evening.",
+      "tokens": [
+        "It",
+        "might",
+        "snow",
+        "tomorrow",
+        "evening"
+      ],
+      "answerText": "It might snow tomorrow evening",
+      "extraTokens": [
+        "snowing"
+      ],
+      "trans": "Tối mai trời có lẽ sẽ có tuyết rơi.",
+      "why": "Sau động từ khuyết thiếu <b>might</b> (có lẽ), động từ luôn ở dạng <b>nguyên mẫu</b> (<b>snow</b>), và cụm thời gian <b>tomorrow evening</b> đặt cuối câu.",
+      "wrongReasons": {
+        "0": "Không dùng <b>snowing</b> sau 'might' (chỉ dùng V-ing sau is/am/are).",
+        "1": "Trong tiếng Anh nói <b>tomorrow evening</b> (ngày mai buổi tối), ngược thứ tự tiếng Việt (tối mai)!"
+      },
+      "tip": "Cứ sau <b>can / could / must / should / might / will</b> → dùng động từ <b>nguyên mẫu</b> (không thêm s/ed/ing)!",
+      "vocab": [
+        [
+          "might",
+          "có lẽ (không chắc)"
+        ],
+        [
+          "snow",
+          "có tuyết rơi"
+        ],
+        [
+          "tomorrow evening",
+          "tối mai"
+        ]
+      ]
+    },
+    {
+      "id": "b05",
+      "skill": "builder",
+      "part": "Writing & Syntax",
+      "type": "builder",
+      "viPrompt": "Mặc dù trời lạnh, chúng tớ vẫn bơi ngoài biển.",
+      "clue": "Đưa từ nối hoặc vế đầu lên: We + went swimming + in the sea + although + it was cold.",
+      "tokens": [
+        "We",
+        "went",
+        "swimming",
+        "in",
+        "the",
+        "sea",
+        "although",
+        "it",
+        "was",
+        "cold"
+      ],
+      "answerText": "We went swimming in the sea although it was cold",
+      "extraTokens": [
+        "but"
+      ],
+      "trans": "Chúng tớ đã đi bơi ngoài biển mặc dù trời lạnh.",
+      "why": "<b>although</b> (mặc dù) nối hai ý trái ngược. Có <b>although</b> rồi thì tuyệt đối KHÔNG dùng thêm <b>but</b>!",
+      "wrongReasons": {
+        "0": "Không bao giờ ghép cả <b>although</b> lẫn <b>but</b> trong cùng 1 câu tiếng Anh.",
+        "1": "Cụm cố định quá khứ là <b>went swimming</b> (go swimming → went swimming)."
+      },
+      "tip": "Người Việt hay dịch 'Mặc dù... nhưng...' → sai! Trong tiếng Anh: <b>1 câu chỉ chọn although HOẶC but thôi!</b>",
+      "vocab": [
+        [
+          "although",
+          "mặc dù"
+        ],
+        [
+          "went swimming",
+          "đã đi bơi"
+        ],
+        [
+          "sea",
+          "biển"
+        ]
+      ]
+    },
+    {
+      "id": "b06",
+      "skill": "builder",
+      "part": "Writing & Syntax",
+      "type": "builder",
+      "viPrompt": "Chiếc ô của bạn to hơn nhiều so với của tớ.",
+      "clue": "Cấu trúc so sánh hơn: Your umbrella + is + much bigger + than + mine.",
+      "tokens": [
+        "Your",
+        "umbrella",
+        "is",
+        "much",
+        "bigger",
+        "than",
+        "mine"
+      ],
+      "answerText": "Your umbrella is much bigger than mine",
+      "extraTokens": [
+        "my"
+      ],
+      "trans": "Chiếc ô của bạn to hơn nhiều so với của tớ.",
+      "why": "<b>mine</b> = <b>my umbrella</b> (đại từ sở hữu đứng một mình thay cho cả cụm 'my + danh từ' để khỏi lặp lại!).",
+      "wrongReasons": {
+        "0": "Không dùng <b>my</b> đứng trơ trọi cuối câu vì <b>my</b> luôn phải có danh từ theo sau (my umbrella).",
+        "1": "<b>much</b> đứng trước tính từ so sánh hơn <b>bigger</b> để nhấn mạnh 'hơn nhiều'."
+      },
+      "tip": "Đẹp điểm Flyers với đại từ sở hữu: <b>mine</b> (của tớ) | <b>yours</b> (của bạn) | <b>hers</b> (của cô ấy) | <b>theirs</b> (của họ)!",
+      "vocab": [
+        [
+          "bigger than",
+          "to hơn"
+        ],
+        [
+          "mine",
+          "cái của tớ"
+        ],
+        [
+          "umbrella",
+          "chiếc ô"
+        ]
+      ]
+    },
+    {
+      "id": "b07",
+      "skill": "builder",
+      "part": "Writing & Syntax",
+      "type": "builder",
+      "viPrompt": "Bạn nên đi ngủ sớm hơn vào những ngày đi học.",
+      "clue": "Lời khuyên với 'should': You + should + go to bed + earlier + on school days.",
+      "tokens": [
+        "You",
+        "should",
+        "go",
+        "to",
+        "bed",
+        "earlier",
+        "on",
+        "school",
+        "days"
+      ],
+      "answerText": "You should go to bed earlier on school days",
+      "extraTokens": [
+        "in"
+      ],
+      "trans": "Bạn nên đi ngủ sớm hơn vào những ngày đi học.",
+      "why": "<b>should + V nguyên mẫu (go to bed)</b> dùng để khuyên bảo. Khi nói 'vào những ngày...', ta dùng giới từ <b>on</b> (<b>on school days</b>).",
+      "wrongReasons": {
+        "0": "Không dùng <b>in</b> cho 'days' — quy tắc luôn là <b>ON + ngày</b> (on Monday, on school days).",
+        "1": "<b>early</b> đổi sang so sánh hơn là <b>earlier</b> (y → ier)."
+      },
+      "tip": "Gặp chữ <b>days</b> → nhớ ngay giới từ <b>ON</b> (on sunny days, on school days, on weekends)!",
+      "vocab": [
+        [
+          "should",
+          "nên"
+        ],
+        [
+          "earlier",
+          "sớm hơn"
+        ],
+        [
+          "school days",
+          "những ngày đi học"
+        ]
+      ]
+    },
+    {
+      "id": "b08",
+      "skill": "builder",
+      "part": "Writing & Syntax",
+      "type": "builder",
+      "viPrompt": "Chú mèo đang ngủ dưới cái bàn lớn màu nâu.",
+      "clue": "Chú ý trật tự tính từ tiếng Anh: Kích thước (big) đứng TRƯỚC Màu sắc (brown)!",
+      "tokens": [
+        "The",
+        "cat",
+        "is",
+        "sleeping",
+        "under",
+        "the",
+        "big",
+        "brown",
+        "table"
+      ],
+      "answerText": "The cat is sleeping under the big brown table",
+      "extraTokens": [
+        "on"
+      ],
+      "trans": "Chú mèo đang ngủ dưới cái bàn lớn màu nâu.",
+      "why": "Cụm danh từ có 2 tính từ theo thứ tự: <b>Kích thước (big) → Màu sắc (brown) → Danh từ (table)</b>. Giới từ 'dưới' là <b>under</b>.",
+      "wrongReasons": {
+        "0": "<b>on</b> nghĩa là 'ở trên', sai nghĩa với 'dưới' (<b>under</b>).",
+        "1": "Không xếp <b>brown big table</b> — kích thước luôn đi trước màu sắc!"
+      },
+      "tip": "Mẹo xếp tính từ OSASCOMP dễ nhớ cho bé: <b>To/nhỏ (big) → Màu sắc (brown) → Đồ vật (table)</b>!",
+      "vocab": [
+        [
+          "sleeping",
+          "đang ngủ"
+        ],
+        [
+          "under",
+          "ở dưới"
+        ],
+        [
+          "big brown table",
+          "cái bàn lớn màu nâu"
+        ]
+      ]
+    },
+    {
+      "id": "b09",
+      "skill": "builder",
+      "part": "Writing & Syntax",
+      "type": "builder",
+      "viPrompt": "Họ sẽ làm một chiếc bánh sinh nhật vào thứ Bảy.",
+      "clue": "Dự định tương lai gần: They + are going to + make + a birthday cake + on Saturday.",
+      "tokens": [
+        "They",
+        "are",
+        "going",
+        "to",
+        "make",
+        "a",
+        "birthday",
+        "cake",
+        "on",
+        "Saturday"
+      ],
+      "answerText": "They are going to make a birthday cake on Saturday",
+      "extraTokens": [
+        "making"
+      ],
+      "trans": "Họ sẽ làm một chiếc bánh sinh nhật vào thứ Bảy.",
+      "why": "Cấu trúc dự định <b>be going to + V nguyên mẫu</b> (<b>are going to make</b>) kết hợp giới từ <b>on</b> trước thứ trong tuần (<b>on Saturday</b>).",
+      "wrongReasons": {
+        "0": "Sau <b>going to</b> luôn là động từ nguyên mẫu (<b>make</b>), không dùng <b>making</b>!",
+        "1": "<b>birthday</b> đứng trước <b>cake</b> tạo cụm 'birthday cake' (bánh sinh nhật)."
+      },
+      "tip": "Đừng nhầm 'be going to' với 'make/do': <b>make a cake</b> (làm bánh), <b>do homework</b> (làm bài tập)!",
+      "vocab": [
+        [
+          "be going to",
+          "dự định sẽ"
+        ],
+        [
+          "make a cake",
+          "làm bánh"
+        ],
+        [
+          "on Saturday",
+          "vào thứ Bảy"
+        ]
+      ]
+    },
+    {
+      "id": "b10",
+      "skill": "builder",
+      "part": "Writing & Syntax",
+      "type": "builder",
+      "viPrompt": "Bạn có biết nơi nào chúng ta có thể mua tem không?",
+      "clue": "Câu hỏi với từ quan hệ chỉ nơi chốn: Do you know + where + we can + buy stamps?",
+      "tokens": [
+        "Do",
+        "you",
+        "know",
+        "where",
+        "we",
+        "can",
+        "buy",
+        "stamps?"
+      ],
+      "answerText": "Do you know where we can buy stamps?",
+      "extraTokens": [
+        "can we"
+      ],
+      "trans": "Bạn có biết nơi nào chúng ta có thể mua tem không?",
+      "why": "Đây là câu hỏi gián tiếp: đã đảo trợ động từ ở đầu (<b>Do you know</b>) rồi nên vế sau <b>where</b> KHÔNG đảo ngữ nữa → giữ nguyên <b>we can buy</b>!",
+      "wrongReasons": {
+        "0": "Không viết <b>where can we buy</b> sau 'Do you know' — chỉ được đảo ngữ <b>1 lần</b> ở đầu câu thôi!"
+      },
+      "tip": "Bí kíp ăn điểm tối đa: <b>Do you know where + S + V?</b> (không đảo 2 lần!).",
+      "vocab": [
+        [
+          "stamps",
+          "tem thư"
+        ],
+        [
+          "where",
+          "ở đâu / nơi nào"
+        ],
+        [
+          "buy",
+          "mua"
+        ]
+      ]
+    },
+    {
+      "id": "r01",
+      "skill": "reading",
+      "part": "R&W Part 5",
+      "type": "mcq",
+      "storyTitle": "🏕️ The Camping Surprise",
+      "storyText": "Last Friday, Harry and his dad drove to the mountains to camp by a silver lake. After they put up their yellow tent, Harry tried to catch a fish, but he only caught an old green boot! Suddenly, heavy rain started falling, so they cooked warm tomato soup inside the tent and played chess until midnight.",
+      "prompt": "What did Harry actually catch in the silver lake?",
+      "clue": "Tìm câu có từ 'tried to catch a fish, but he only caught...' trong đoạn truyện.",
+      "options": [
+        "Two silver fish",
+        "An old green boot",
+        "A friendly tortoise",
+        "A yellow tent"
+      ],
+      "optEmoji": [
+        "🐟",
+        "👢",
+        "🐢",
+        "⛺"
+      ],
+      "answer": 1,
+      "speakText": "What did Harry actually catch in the silver lake? He only caught an old green boot.",
+      "trans": "Harry đã thực sự câu được thứ gì dưới hồ nước màu bạc? — Một chiếc ủng cũ màu xanh lá.",
+      "why": "Câu thứ 2 nói rất rõ: <b>Harry tried to catch a fish, but he only caught an old green boot!</b> (cậu ấy chỉ câu được một chiếc ủng cũ màu xanh lá).",
+      "wrongReasons": {
+        "0": "Harry chỉ <b>cố gắng</b> câu cá (tried to catch a fish), chứ không bắt được con cá nào.",
+        "2": "Không có con rùa nào xuất hiện trong câu chuyện.",
+        "3": "Cái lều vàng là nơi hai bố con dựng để ngủ (<b>put up their yellow tent</b>)."
+      },
+      "tip": "Khi làm Reading Part 5, luôn dò lại đúng <b>động từ trong câu hỏi (catch/caught)</b> để lấy bằng chứng chính xác!",
+      "vocab": [
+        [
+          "put up a tent",
+          "dựng lều"
+        ],
+        [
+          "caught",
+          "đã bắt/câu được (catch)"
+        ],
+        [
+          "midnight",
+          "nửa đêm"
+        ]
+      ]
+    },
+    {
+      "id": "r02",
+      "skill": "reading",
+      "part": "R&W Part 5",
+      "type": "mcq",
+      "storyTitle": "🏕️ The Camping Surprise",
+      "storyText": "Last Friday, Harry and his dad drove to the mountains to camp by a silver lake. After they put up their yellow tent, Harry tried to catch a fish, but he only caught an old green boot! Suddenly, heavy rain started falling, so they cooked warm tomato soup inside the tent and played chess until midnight.",
+      "prompt": "Why did Harry and his dad stay inside the tent and play chess?",
+      "clue": "Đọc câu bắt đầu bằng 'Suddenly...' và tìm nguyên nhân trước chữ 'so'.",
+      "options": [
+        "Because they were afraid of bears.",
+        "Because Harry felt ill.",
+        "Because heavy rain started falling.",
+        "Because it was too sunny outside."
+      ],
+      "answer": 2,
+      "speakText": "Why did Harry and his dad stay inside the tent and play chess? Because heavy rain started falling.",
+      "trans": "Tại sao Harry và bố ở trong lều và chơi cờ vua? — Vì trời bắt đầu đổ mưa lớn.",
+      "why": "Bài đọc ghi rõ: <b>Suddenly, heavy rain started falling, so they cooked warm tomato soup inside the tent and played chess</b>.",
+      "wrongReasons": {
+        "0": "Bài đọc không hề nhắc tới con gấu nào.",
+        "1": "Harry không bị ốm (felt ill) trong câu chuyện.",
+        "3": "Thời tiết mưa lớn chứ không phải nắng gắt (too sunny)."
+      },
+      "tip": "Câu hỏi bắt đầu bằng <b>Why...?</b> thường nằm ngay cạnh liên từ <b>so</b> hoặc <b>because</b> trong đoạn văn!",
+      "vocab": [
+        [
+          "suddenly",
+          "đột nhiên"
+        ],
+        [
+          "tomato soup",
+          "súp cà chua"
+        ],
+        [
+          "play chess",
+          "chơi cờ vua"
+        ]
+      ]
+    },
+    {
+      "id": "r03",
+      "skill": "reading",
+      "part": "R&W Part 5",
+      "type": "mcq",
+      "storyTitle": "🚀 Katy's Space Fair",
+      "storyText": "On Wednesday, Katy's class had a Space Fair in the school hall. Katy built a model rocket out of empty cardboard boxes and silver paper. Her best friend, William, brought a real telescope so everyone could look at the Moon through the big window. Katy didn't win first prize, but the head teacher gave her a special prize for the funniest astronaut costume!",
+      "prompt": "What did Katy use to make her model rocket?",
+      "clue": "Tìm tên vật liệu ngay sau cụm 'built a model rocket out of...'.",
+      "options": [
+        "Wood and red paint",
+        "Cardboard boxes and silver paper",
+        "Plastic bottles and glue",
+        "Metal and glass"
+      ],
+      "answer": 1,
+      "speakText": "Katy built a model rocket out of empty cardboard boxes and silver paper.",
+      "trans": "Katy đã dùng gì để làm mô hình tên lửa? — Những hộp bìa cứng rỗng và giấy màu bạc.",
+      "why": "Dẫn chứng chính xác ở câu 2: <b>built a model rocket out of empty cardboard boxes and silver paper</b>.",
+      "wrongReasons": {
+        "0": "Gỗ và sơn đỏ không có trong bài.",
+        "2": "Chai nhựa và keo dán không được nhắc đến.",
+        "3": "Kim loại và kính không được nhắc đến."
+      },
+      "tip": "Cụm từ Flyers hay gặp: <b>make/build something out of ...</b> = làm thứ gì từ chất liệu gì!",
+      "vocab": [
+        [
+          "cardboard box",
+          "hộp bìa các-tông"
+        ],
+        [
+          "model rocket",
+          "mô hình tên lửa"
+        ],
+        [
+          "telescope",
+          "kính thiên văn"
+        ]
+      ]
+    },
+    {
+      "id": "r04",
+      "skill": "reading",
+      "part": "R&W Part 5",
+      "type": "mcq",
+      "storyTitle": "🚀 Katy's Space Fair",
+      "storyText": "On Wednesday, Katy's class had a Space Fair in the school hall. Katy built a model rocket out of empty cardboard boxes and silver paper. Her best friend, William, brought a real telescope so everyone could look at the Moon through the big window. Katy didn't win first prize, but the head teacher gave her a special prize for the funniest astronaut costume!",
+      "prompt": "Why did the head teacher give Katy a special prize?",
+      "clue": "Đọc kỹ câu cuối cùng của đoạn văn!",
+      "options": [
+        "For the fastest rocket",
+        "For bringing a real telescope",
+        "For the funniest astronaut costume",
+        "For writing the longest story"
+      ],
+      "answer": 2,
+      "speakText": "The head teacher gave her a special prize for the funniest astronaut costume!",
+      "trans": "Vì sao cô hiệu trưởng trao giải thưởng đặc biệt cho Katy? — Vì bộ trang phục phi hành gia hài hước nhất.",
+      "why": "Câu cuối ghi rõ: <b>gave her a special prize for the funniest astronaut costume!</b>",
+      "wrongReasons": {
+        "0": "Bài không nói tên lửa bay nhanh nhất, mà Katy cũng không đạt giải nhất (didn't win first prize).",
+        "1": "Người mang kính thiên văn thật là bạn thân <b>William</b>, không phải Katy!",
+        "3": "Không có cuộc thi viết truyện nào ở đây."
+      },
+      "tip": "Cẩn thận bẫy đổi người! Luôn kiểm tra <b>ai</b> làm việc đó (<b>William</b> mang telescope, <b>Katy</b> mặc costume)!",
+      "vocab": [
+        [
+          "head teacher",
+          "hiệu trưởng"
+        ],
+        [
+          "special prize",
+          "giải đặc biệt"
+        ],
+        [
+          "costume",
+          "bộ trang phục"
+        ]
+      ]
+    },
+    {
+      "id": "r05",
+      "skill": "reading",
+      "part": "R&W Part 5",
+      "type": "mcq",
+      "storyTitle": "🍰 The Baking Disaster",
+      "storyText": "Oliver wanted to surprise his mum on her birthday by baking a giant lemon cake. He read the recipe carefully, found the flour, butter, eggs, and sugar, and mixed everything in a huge bowl. However, when the cake came out of the oven, it tasted terribly salty! Oliver laughed when he saw the white salt jar next to the sugar jar.",
+      "prompt": "Why did Oliver's birthday cake taste terrible?",
+      "clue": "Đọc câu cuối cùng xem cái lọ màu trắng nào nằm cạnh lọ đường ('sugar jar')!",
+      "options": [
+        "He forgot to use any eggs.",
+        "He put salt in the cake instead of sugar.",
+        "He burnt it in the oven for three hours.",
+        "He used lemons from the garden."
+      ],
+      "answer": 1,
+      "speakText": "It tasted terribly salty! Oliver laughed when he saw the white salt jar next to the sugar jar.",
+      "trans": "Vì sao bánh sinh nhật của Oliver lại có vị tệ? — Vì bạn ấy bỏ nhầm muối thay vì đường!",
+      "why": "Bài đọc mô tả bánh <b>tasted terribly salty</b> (mặn kinh khủng) và Oliver cười khi thấy <b>the white salt jar next to the sugar jar</b> → chứng tỏ cậu lấy nhầm hũ muối!",
+      "wrongReasons": {
+        "0": "Oliver có tìm thấy và trộn trứng rồi (found ... eggs, and mixed everything).",
+        "2": "Bài không hề nói bánh bị cháy (burnt) hay nướng 3 tiếng.",
+        "3": "Chanh là đúng công thức bánh chanh (lemon cake), không phải nguyên nhân làm bánh bị mặn."
+      },
+      "tip": "Dạng câu hỏi suy luận (inference) rất hay có trong Flyers: nối manh mối <b>salty + salt jar next to sugar jar</b>!",
+      "vocab": [
+        [
+          "recipe",
+          "công thức nấu ăn"
+        ],
+        [
+          "oven",
+          "lò nướng"
+        ],
+        [
+          "salty",
+          "mặn"
+        ]
+      ]
+    },
+    {
+      "id": "r06",
+      "skill": "reading",
+      "part": "R&W Part 5",
+      "type": "mcq",
+      "storyTitle": "🍰 The Baking Disaster",
+      "storyText": "Oliver wanted to surprise his mum on her birthday by baking a giant lemon cake. He read the recipe carefully, found the flour, butter, eggs, and sugar, and mixed everything in a huge bowl. However, when the cake came out of the oven, it tasted terribly salty! Oliver laughed when he saw the white salt jar next to the sugar jar.",
+      "prompt": "How did Oliver feel when he discovered his mistake?",
+      "clue": "Nhìn hành động của Oliver ở câu cuối ('Oliver ___ when he saw...').",
+      "options": [
+        "He was very angry.",
+        "He thought it was funny and laughed.",
+        "He started crying.",
+        "He went straight to bed."
+      ],
+      "answer": 1,
+      "speakText": "Oliver laughed when he saw the white salt jar next to the sugar jar.",
+      "trans": "Oliver cảm thấy thế nào khi phát hiện lỗi nhầm của mình? — Cậu thấy buồn cười và bật cười.",
+      "why": "Từ khóa <b>Oliver laughed</b> (bật cười) cho thấy cậu vui vẻ coi đó là chuyện hài hước chứ không hề giận dữ hay khóc.",
+      "wrongReasons": {
+        "0": "Không có chi tiết nào cho thấy Oliver tức giận (angry).",
+        "2": "Cậu ấy cười (laughed), trái nghĩa với khóc (crying).",
+        "3": "Bài không nói Oliver đi ngủ."
+      },
+      "tip": "Hãy để ý các động từ chỉ cảm xúc trong bài đọc: <b>laughed = funny/happy</b>, <b>cried = sad</b>, <b>shouted = angry</b>!",
+      "vocab": [
+        [
+          "surprise",
+          "gây bất ngờ"
+        ],
+        [
+          "mistake",
+          "lỗi nhầm lẫn"
+        ],
+        [
+          "laughed",
+          "đã bật cười"
+        ]
+      ]
+    },
+    {
+      "id": "r07",
+      "skill": "reading",
+      "part": "R&W Part 5",
+      "type": "mcq",
+      "storyTitle": "❄️ Snowy Rescue",
+      "storyText": "During the winter holiday, Emma stayed at her uncle's house in the snowy Alps. One morning, she heard a quiet sound near the wooden bridge outside. It was a little brown fox with an injured leg! Emma wrapped it gently in her wool scarf and carried it back to her uncle, who is a clever vet. Two weeks later, the fox ran happily back into the forest.",
+      "prompt": "What was wrong with the little brown fox?",
+      "clue": "Tìm miêu tả ngay sau cụm 'a little brown fox with...'.",
+      "options": [
+        "It was lost in the city.",
+        "It had an injured leg.",
+        "It was very hungry.",
+        "It was stuck on a tree."
+      ],
+      "answer": 1,
+      "speakText": "It was a little brown fox with an injured leg!",
+      "trans": "Chú cáo nâu nhỏ bị làm sao? — Nó bị thương ở một bên chân.",
+      "why": "Câu thứ 3 nêu trực tiếp: <b>a little brown fox with an injured leg</b> (một chú cáo nâu nhỏ với cái chân bị thương).",
+      "wrongReasons": {
+        "0": "Bối cảnh là trên núi tuyết Alps gần rừng, không phải thành phố.",
+        "2": "Bài không nói chú cáo bị đói (hungry).",
+        "3": "Chú cáo nằm gần cây cầu gỗ (near the wooden bridge), không bị kẹt trên cây."
+      },
+      "tip": "Khi gặp từ mới như <b>injured</b>, hãy đoán nghĩa qua ngữ cảnh: chú cáo phải nhờ bác sĩ thú y (<b>vet</b>) chữa → nghĩa là bị thương!",
+      "vocab": [
+        [
+          "injured",
+          "bị thương"
+        ],
+        [
+          "wrapped",
+          "quấn/bọc lại"
+        ],
+        [
+          "vet",
+          "bác sĩ thú y"
+        ]
+      ]
+    },
+    {
+      "id": "r08",
+      "skill": "reading",
+      "part": "R&W Part 5",
+      "type": "mcq",
+      "storyTitle": "❄️ Snowy Rescue",
+      "storyText": "During the winter holiday, Emma stayed at her uncle's house in the snowy Alps. One morning, she heard a quiet sound near the wooden bridge outside. It was a little brown fox with an injured leg! Emma wrapped it gently in her wool scarf and carried it back to her uncle, who is a clever vet. Two weeks later, the fox ran happily back into the forest.",
+      "prompt": "Who helped the fox get better?",
+      "clue": "Nhìn mệnh đề quan hệ 'who is a clever vet' để xem ai là bác sĩ thú y!",
+      "options": [
+        "Emma's dad",
+        "A friendly policeman",
+        "Emma's uncle",
+        "A journalist"
+      ],
+      "answer": 2,
+      "speakText": "She carried it back to her uncle, who is a clever vet.",
+      "trans": "Ai đã giúp chú cáo khỏe lại? — Chú/bác của Emma (bác sĩ thú y).",
+      "why": "Mệnh đề <b>her uncle, who is a clever vet</b> chỉ rõ người bác/chú của Emma là bác sĩ thú y giỏi và đã chữa lành cho chú cáo.",
+      "wrongReasons": {
+        "0": "Bố của Emma không xuất hiện trong câu chuyện.",
+        "1": "Chú cảnh sát không được nhắc tới.",
+        "3": "Nhà báo không được nhắc tới."
+      },
+      "tip": "Mệnh đề sau chữ <b>who</b> luôn bổ nghĩa trực tiếp cho người đứng ngay trước dấu phẩy (<b>her uncle</b>)!",
+      "vocab": [
+        [
+          "wool scarf",
+          "khăn len"
+        ],
+        [
+          "clever",
+          "thông minh/khéo léo"
+        ],
+        [
+          "two weeks later",
+          "hai tuần sau"
+        ]
+      ]
+    },
+    {
+      "id": "r09",
+      "skill": "reading",
+      "part": "R&W Part 5",
+      "type": "mcq",
+      "storyTitle": "🚲 The Secret Message",
+      "storyText": "Every afternoon, Leo and his sister Mia cycle to the quiet park behind the library. Last Tuesday, Mia spotted a glass bottle under the biggest oak tree. Inside, there was a tiny map drawn on yellow paper and a message saying: 'Walk twenty steps east from the swing.' They followed the clue carefully and discovered a metal box full of shiny chocolate coins!",
+      "prompt": "Where did Mia find the glass bottle?",
+      "clue": "Tìm câu có 'spotted a glass bottle' ('spotted' = nhìn thấy/phát hiện).",
+      "options": [
+        "Inside the library",
+        "Under the biggest oak tree",
+        "On top of the swing",
+        "Behind Leo's bicycle"
+      ],
+      "answer": 1,
+      "speakText": "Last Tuesday, Mia spotted a glass bottle under the biggest oak tree.",
+      "trans": "Mia tìm thấy cái chai thủy tinh ở đâu? — Dưới gốc cây sồi lớn nhất.",
+      "why": "Đáp án lấy đúng từng chữ từ câu 2: <b>under the biggest oak tree</b> (<b>spotted</b> đồng nghĩa với <b>found / saw</b>).",
+      "wrongReasons": {
+        "0": "Thư viện chỉ là mốc để miêu tả vị trí công viên (behind the library).",
+        "2": "Xích đu (swing) là mốc chỉ đường trong bản đồ kho báu, không phải chỗ nhặt chai.",
+        "3": "Không nói tìm thấy sau xe đạp."
+      },
+      "tip": "Trong Reading Flyers, đề hay dùng <b>từ đồng nghĩa</b>: <b>spotted = saw/found</b> | <b>discovered = found</b>!",
+      "vocab": [
+        [
+          "spotted",
+          "phát hiện/nhìn thấy"
+        ],
+        [
+          "clue",
+          "manh mối"
+        ],
+        [
+          "discovered",
+          "tìm ra/khám phá"
+        ]
+      ]
+    },
+    {
+      "id": "r10",
+      "skill": "reading",
+      "part": "R&W Part 5",
+      "type": "mcq",
+      "storyTitle": "🚲 The Secret Message",
+      "storyText": "Every afternoon, Leo and his sister Mia cycle to the quiet park behind the library. Last Tuesday, Mia spotted a glass bottle under the biggest oak tree. Inside, there was a tiny map drawn on yellow paper and a message saying: 'Walk twenty steps east from the swing.' They followed the clue carefully and discovered a metal box full of shiny chocolate coins!",
+      "prompt": "What was inside the metal box?",
+      "clue": "Đọc cụm từ cuối cùng sau 'a metal box full of...'.",
+      "options": [
+        "Old silver rings",
+        "Shiny chocolate coins",
+        "Three glass bottles",
+        "A library book"
+      ],
+      "answer": 1,
+      "speakText": "They discovered a metal box full of shiny chocolate coins!",
+      "trans": "Có thứ gì bên trong chiếc hộp kim loại? — Những đồng xu sô-cô-la lấp lánh.",
+      "why": "Câu cuối cùng nói rõ: <b>a metal box full of shiny chocolate coins!</b>",
+      "wrongReasons": {
+        "0": "Không có nhẫn bạc (silver rings) trong bài.",
+        "2": "Chỉ có 1 cái chai thủy tinh đựng bản đồ ở ngoài, không phải trong hộp.",
+        "3": "Không có sách thư viện trong hộp."
+      },
+      "tip": "Cụm từ miêu tả hữu ích: <b>full of + danh từ</b> = đầy ắp cái gì đó!",
+      "vocab": [
+        [
+          "full of",
+          "đầy ắp"
+        ],
+        [
+          "shiny",
+          "lấp lánh"
+        ],
+        [
+          "chocolate coins",
+          "đồng xu sô-cô-la"
+        ]
+      ]
+    }
+  ]
+}

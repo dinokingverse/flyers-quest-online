@@ -1,0 +1,67 @@
+name: Auto Update Question Bank Manifest
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/questions.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Recalculate data/manifest.json
+        run: |
+          node -e '
+            const fs = require("fs");
+            const crypto = require("crypto");
+            const qRaw = fs.readFileSync("data/questions.json", "utf8");
+            const qData = JSON.parse(qRaw);
+            const list = Array.isArray(qData) ? qData : (qData.questions || []);
+            const bySkill = {};
+            for (const q of list) {
+              if (q && q.skill) bySkill[q.skill] = (bySkill[q.skill] || 0) + 1;
+            }
+            let prev = {};
+            try { prev = JSON.parse(fs.readFileSync("data/manifest.json", "utf8")); } catch {}
+            const hash = crypto.createHash("sha256").update(qRaw).digest("hex").slice(0, 8);
+            let nextVer = qData.version || prev.version || "1.0.0";
+            if (prev.hash && prev.hash !== hash && nextVer === prev.version) {
+              const m = String(nextVer).match(/^(\d+)\.(\d+)\.(\d+)$/);
+              nextVer = m ? `${m[1]}.${m[2]}.${Number(m[3]) + 1}` : "1.0.1";
+            }
+            if (prev.hash === hash && prev.count === list.length && prev.version === nextVer) {
+              console.log("Manifest already up to date.");
+              process.exit(0);
+            }
+            const manifest = {
+              version: nextVer,
+              updatedAt: new Date().toISOString(),
+              count: list.length,
+              bySkill,
+              hash,
+              dataUrl: "./data/questions.json",
+              changelog: `Tự động cập nhật từ GitHub (${list.length} câu hỏi).`
+            };
+            fs.writeFileSync("data/manifest.json", JSON.stringify(manifest, null, 2) + "\n");
+            console.log("Updated manifest to v" + nextVer, "count=" + list.length);
+          '
+
+      - name: Commit updated manifest
+        run: |
+          if git diff --quiet data/manifest.json; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/manifest.json
+          git commit -m "chore: auto-update data/manifest.json [skip ci]"
+          git push

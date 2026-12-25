@@ -1,0 +1,26 @@
+{
+  "name": "Flyers Quest — Đảo Kho Báu A2",
+  "short_name": "Flyers Quest",
+  "description": "Trò chơi luyện thi Cambridge A2 Flyers cho iPad 10 có giải thích cặn kẽ và tự động/thủ công cập nhật ngân hàng câu hỏi.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#DDF2FF",
+  "theme_color": "#2484F5",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
