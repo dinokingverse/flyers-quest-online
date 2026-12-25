@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-25T15:58:40.486Z",
+  "updatedAt": "2026-12-25T16:07:27.734Z",
   "count": 72,
   "bySkill": {
     "vocab": 14,
@@ -10,6 +10,7 @@
     "builder": 10,
     "reading": 10
   },
+  "hash": "4f4d908c",
   "dataUrl": "./data/questions.json",
-  "changelog": "Ngân hàng gốc gồm 72 câu chuẩn Cambridge A2 Flyers có giải thích chi tiết từng đáp án."
+  "changelog": "Tự động cập nhật từ GitHub (72 câu hỏi)."
 }
