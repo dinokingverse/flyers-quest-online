@@ -1,16 +1,18 @@
 {
-  "version": "1.0.0",
-  "updatedAt": "2026-12-25T16:07:27.734Z",
-  "count": 72,
+  "version": "2.0.0",
+  "updatedAt": "2026-12-30T04:26:22.826Z",
+  "count": 220,
   "bySkill": {
-    "vocab": 14,
-    "dialogue": 12,
-    "grammar": 16,
-    "listening": 10,
-    "builder": 10,
-    "reading": 10
+    "vocab": 26,
+    "dialogue": 24,
+    "grammar": 30,
+    "listening": 20,
+    "builder": 20,
+    "reading": 20,
+    "grade5": 40,
+    "grade6_clc": 40
   },
-  "hash": "4f4d908c",
+  "hash": "8f41fca8",
   "dataUrl": "./data/questions.json",
-  "changelog": "Tự động cập nhật từ GitHub (72 câu hỏi)."
+  "changelog": "Nâng cấp lớn v2.0.0: 140 câu Flyers + 40 câu Tiếng Anh lớp 5 (Global Success) + 40 câu thi vào lớp 6 trường CLC!"
 }

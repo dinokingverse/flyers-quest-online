@@ -60,8 +60,13 @@
       desc: "Đọc truyện ngắn phiêu lưu Flyers và tìm bằng chứng chính xác trong bài đọc."
     }
   ];
-  const ISLAND_MAP = Object.fromEntries(ISLANDS.map(i => [i.id, i]));
-  const VALID_SKILLS = new Set(ISLANDS.map(i => i.id));
+  const EXAM_SKILLS = [
+    { id: "grade5", name: "Tiếng Anh Lớp 5", part: "GDPT 2018", emoji: "📘", color: "#2484F5" },
+    { id: "grade6_clc", name: "Vào Lớp 6 CLC", part: "CLC Tuyển sinh", emoji: "🎓", color: "#7C5CFA" }
+  ];
+  const ALL_SKILLS = [...ISLANDS, ...EXAM_SKILLS];
+  const ISLAND_MAP = Object.fromEntries(ALL_SKILLS.map(i => [i.id, i]));
+  const VALID_SKILLS = new Set(ALL_SKILLS.map(i => i.id));
   const AVATARS = ["🦉", "🦊", "🐼", "🚀", "🐬", "🦁"];
 
   const RANKS = [
@@ -114,7 +119,9 @@
         grammar: { right: 0, total: 0, bestStars: 0 },
         listening: { right: 0, total: 0, bestStars: 0 },
         builder: { right: 0, total: 0, bestStars: 0 },
-        reading: { right: 0, total: 0, bestStars: 0 }
+        reading: { right: 0, total: 0, bestStars: 0 },
+        grade5: { right: 0, total: 0, bestStars: 0 },
+        grade6_clc: { right: 0, total: 0, bestStars: 0 }
       },
       mistakes: {},
       totalRounds: 0,
@@ -587,7 +594,7 @@
     }
 
     listEl.innerHTML = filtered.slice(0, 120).map(q => {
-      const isl = ISLAND_MAP[q.skill];
+      const isl = ISLAND_MAP[q.skill] || ISLANDS[0];
       const title = q.type === "builder" ? q.viPrompt : q.skill === "dialogue" ? q.speakerA.text : q.skill === "grammar" ? q.sentence : q.prompt;
       const ans = q.type === "builder" ? q.answerText : q.options[q.answer];
       return `
@@ -856,6 +863,7 @@
 
   function showScreen(id) {
     stopSpeech();
+    if (id !== "screen-exam" && typeof stopExamTimer === "function") stopExamTimer();
     document.querySelectorAll(".screen").forEach(s => s.classList.remove("active"));
     document.getElementById(id).classList.add("active");
     try { window.scrollTo({ top: 0, behavior: "smooth" }); } catch { try { window.scrollTo(0, 0); } catch {} }
@@ -884,7 +892,13 @@
     document.getElementById("hero-greeting").textContent = `Chào ${state.name}! Sẵn sàng chinh phục Flyers chưa?`;
     document.getElementById("home-xp-fill").style.width = `${rank.pct}%`;
     document.getElementById("home-xp-label").textContent = rank.label;
-    document.getElementById("total-bank-label").textContent = `${QUESTIONS.length} câu hỏi chuẩn A2 · Tự động & thủ công cập nhật`;
+    document.getElementById("total-bank-label").textContent = `${QUESTIONS.length} câu hỏi · Flyers + Lớp 5 + Lớp 6 CLC`;
+    const g5Cnt = QUESTIONS.filter(q => q.skill === "grade5").length;
+    const clcCnt = QUESTIONS.filter(q => q.skill === "grade6_clc").length;
+    const g5Meta = document.getElementById("g5-bank-meta");
+    const clcMeta = document.getElementById("clc-bank-meta");
+    if (g5Meta) g5Meta.textContent = `📚 ${g5Cnt} câu hỏi`;
+    if (clcMeta) clcMeta.textContent = `📚 ${clcCnt} câu hỏi`;
 
     const mCount = mistakeIds().length;
     const revBtn = document.getElementById("btn-start-review");
@@ -978,7 +992,7 @@
     session.eliminatedIndices = [];
     session.transcriptShown = false;
 
-    const isl = ISLAND_MAP[q.skill];
+    const isl = ISLAND_MAP[q.skill] || ISLANDS[0];
     document.getElementById("play-island-title").textContent = session.mode === "boss"
       ? "🚀 Thử thách Tổng hợp"
       : session.mode === "review"
@@ -998,7 +1012,7 @@
       heartsEl.style.display = "none";
     }
 
-    document.getElementById("q-skill-pill").textContent = `${isl.emoji} ${isl.name.replace("Đảo ", "")}`;
+    document.getElementById("q-skill-pill").textContent = `${(isl || ISLANDS[0]).emoji} ${(isl || ISLANDS[0]).name.replace("Đảo ", "")}`;
     document.getElementById("q-part-pill").textContent = q.part;
     document.getElementById("q-review-pill").style.display = state.mistakes[q.id] ? "inline-flex" : "none";
 
@@ -1018,6 +1032,12 @@
     if (q.skill === "vocab") {
       inst.textContent = "Đọc lời giải thích và chọn từ vựng Flyers chính xác:";
       body.innerHTML = `<div class="q-prompt"><p class="q-main-text">“${escapeHtml(q.prompt)}”</p></div>`;
+    } else if (q.skill === "grade5") {
+      inst.textContent = "Câu hỏi Tiếng Anh Lớp 5 (Global Success · CT mới 2018):";
+      body.innerHTML = `<div class="q-prompt"><p class="q-main-text">${escapeHtml(q.prompt)}</p></div>`;
+    } else if (q.skill === "grade6_clc") {
+      inst.textContent = "Câu hỏi phân hóa Thi vào Lớp 6 Trường Chất Lượng Cao:";
+      body.innerHTML = `<div class="q-prompt"><p class="q-main-text">${escapeHtml(q.prompt)}</p></div>`;
     } else if (q.skill === "dialogue") {
       inst.textContent = "Chọn câu trả lời tự nhiên nhất để hoàn thành đoạn hội thoại:";
       body.innerHTML = `
@@ -1169,6 +1189,7 @@
   }
 
   function recordResult(q, isCorrect) {
+    if (!state.skillStats[q.skill]) state.skillStats[q.skill] = { right: 0, total: 0, bestStars: 0 };
     const st = state.skillStats[q.skill];
     st.total += 1;
     if (isCorrect) {
@@ -1538,12 +1559,12 @@
     const btn = e.currentTarget;
     if (!restoreArmed) {
       restoreArmed = true;
-      btn.textContent = "⚠️ Chạm lần nữa để khôi phục 72 câu gốc";
-      setTimeout(() => { restoreArmed = false; btn.textContent = "↩️ Khôi phục 72 câu gốc"; }, 4000);
+      btn.textContent = "⚠️ Chạm lần nữa để khôi phục 220 câu gốc";
+      setTimeout(() => { restoreArmed = false; btn.textContent = "↩️ Khôi phục 220 câu gốc"; }, 4000);
       return;
     }
     restoreArmed = false;
-    btn.textContent = "↩️ Khôi phục 72 câu gốc";
+    btn.textContent = "↩️ Khôi phục 220 câu gốc";
     syncCfg.remoteUrl = "";
     syncCfg.lastHash = "";
     syncCfg.version = "0.0.0";
@@ -1635,7 +1656,7 @@
     const rows = ids.map(id => {
       const q = QUESTIONS.find(x => x.id === id);
       if (!q) return "";
-      const isl = ISLAND_MAP[q.skill];
+      const isl = ISLAND_MAP[q.skill] || ISLANDS[0];
       const promptTxt = q.type === "builder" ? q.viPrompt : q.skill === "dialogue" ? q.speakerA.text : q.skill === "grammar" ? q.sentence : q.prompt;
       const ansTxt = q.type === "builder" ? q.answerText : q.options[q.answer];
       return `
@@ -1658,8 +1679,8 @@
   }
   function renderParentModal() {
     let totalQ = 0, totalR = 0;
-    const bars = ISLANDS.map(isl => {
-      const st = state.skillStats[isl.id];
+    const bars = ALL_SKILLS.map(isl => {
+      const st = state.skillStats[isl.id] || { right: 0, total: 0, bestStars: 0 };
       totalQ += st.total; totalR += st.right;
       const pct = st.total > 0 ? Math.round((st.right / st.total) * 100) : 0;
       return `
@@ -1778,6 +1799,355 @@
       navigator.serviceWorker.register("./sw.js").catch(() => {});
     });
   }
+
+
+  /* =====================================================================
+     8. TIMED MOCK EXAM ENGINE (GRADE 5 GLOBAL SUCCESS & GRADE 6 CLC)
+     ===================================================================== */
+  let exam = {
+    skill: "grade5",
+    title: "",
+    questions: [],
+    displayOrders: [],
+    answers: {},
+    flags: {},
+    currentIdx: 0,
+    totalSeconds: 1200,
+    remainingSeconds: 1200,
+    paused: false,
+    timerId: null,
+    finished: false,
+    reviewFilter: "all",
+    lastSummary: null,
+    exitArmed: false,
+    submitArmed: false
+  };
+
+  function stopExamTimer() {
+    if (exam.timerId) { clearInterval(exam.timerId); exam.timerId = null; }
+  }
+
+  function formatMMSS(sec) {
+    const s = Math.max(0, Math.floor(sec));
+    const m = String(Math.floor(s / 60)).padStart(2, "0");
+    const r = String(s % 60).padStart(2, "0");
+    return `${m}:${r}`;
+  }
+
+  function updateExamTimerUI() {
+    const pill = document.getElementById("exam-timer");
+    if (!pill) return;
+    pill.textContent = (exam.paused ? "⏸️ " : "⏱️ ") + formatMMSS(exam.remainingSeconds);
+    pill.className = "timer-pill" + (exam.remainingSeconds <= 120 ? " danger" : exam.remainingSeconds <= 300 ? " warn" : "");
+  }
+
+  function startExamTimer() {
+    stopExamTimer();
+    exam.timerId = setInterval(() => {
+      if (exam.paused || exam.finished) return;
+      exam.remainingSeconds = Math.max(0, exam.remainingSeconds - 1);
+      updateExamTimerUI();
+      if (exam.remainingSeconds === 0) {
+        showToast("⏰ Hết giờ! Hệ thống tự động nộp bài và chấm điểm.");
+        finishExam();
+      }
+    }, 1000);
+  }
+
+  function startExam(skill, count, minutes) {
+    const pool = QUESTIONS.filter(q => q.skill === skill && q.type === "mcq");
+    if (pool.length === 0) {
+      showToast("Chưa có câu hỏi cho đề thi này — hãy cập nhật Ngân hàng đề!");
+      return;
+    }
+    const picked = shuffle(pool).slice(0, Math.min(count, pool.length));
+    const title = skill === "grade5"
+      ? `📘 Đề thi thử Lớp 5 (${picked.length} câu)`
+      : `🎓 Đề thi thử Lớp 6 CLC (${picked.length} câu)`;
+
+    exam = {
+      skill,
+      title,
+      questions: picked,
+      displayOrders: picked.map(() => shuffle([0, 1, 2, 3])),
+      answers: {},
+      flags: {},
+      currentIdx: 0,
+      totalSeconds: minutes * 60,
+      remainingSeconds: minutes * 60,
+      paused: false,
+      timerId: null,
+      finished: false,
+      reviewFilter: "all",
+      lastSummary: { skill, count, minutes },
+      exitArmed: false,
+      submitArmed: false
+    };
+
+    document.getElementById("exam-title").textContent = title;
+    document.getElementById("btn-exam-pause").textContent = "⏸️";
+    document.getElementById("btn-exam-exit").textContent = "← Thoát thi";
+    document.getElementById("btn-exam-submit").textContent = "📨 Nộp bài";
+    showScreen("screen-exam");
+    updateExamTimerUI();
+    renderExamQuestion();
+    startExamTimer();
+  }
+
+  function renderExamNav() {
+    const nav = document.getElementById("exam-nav-grid");
+    const answeredCount = Object.keys(exam.answers).length;
+    document.getElementById("exam-answered-count").textContent = `${answeredCount}/${exam.questions.length}`;
+    nav.innerHTML = "";
+    exam.questions.forEach((_, idx) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      const cls = ["exam-qnum"];
+      if (exam.answers[idx] !== undefined) cls.push("answered");
+      if (idx === exam.currentIdx) cls.push("current");
+      if (exam.flags[idx]) cls.push("flagged");
+      b.className = cls.join(" ");
+      b.textContent = String(idx + 1);
+      b.addEventListener("click", () => {
+        sfx.tap();
+        exam.currentIdx = idx;
+        renderExamQuestion();
+      });
+      nav.appendChild(b);
+    });
+  }
+
+  function renderExamQuestion() {
+    const q = exam.questions[exam.currentIdx];
+    const order = exam.displayOrders[exam.currentIdx];
+    const letters = ["A", "B", "C", "D"];
+    const total = exam.questions.length;
+
+    document.getElementById("exam-q-num-pill").textContent = `Câu ${exam.currentIdx + 1} / ${total}`;
+    document.getElementById("exam-q-part-pill").textContent = q.part || ISLAND_MAP[q.skill].name;
+    document.getElementById("exam-q-text").textContent = q.prompt || q.sentence || "";
+
+    const flagBtn = document.getElementById("btn-exam-flag");
+    flagBtn.textContent = exam.flags[exam.currentIdx] ? "🚩 Bỏ đánh dấu" : "🚩 Đánh dấu";
+    flagBtn.className = `btn btn-sm ${exam.flags[exam.currentIdx] ? "btn-sun" : "btn-white"}`;
+
+    const grid = document.getElementById("exam-options-grid");
+    grid.innerHTML = "";
+    order.forEach((origIdx, displayIdx) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      const isSel = exam.answers[exam.currentIdx] === origIdx;
+      btn.className = `opt-btn${isSel ? " exam-selected" : ""}`;
+      btn.innerHTML = `<span class="opt-key">${letters[displayIdx]}</span><span class="opt-text">${escapeHtml(q.options[origIdx])}</span>`;
+      btn.addEventListener("click", () => {
+        sfx.tap();
+        exam.answers[exam.currentIdx] = origIdx;
+        renderExamQuestion();
+      });
+      grid.appendChild(btn);
+    });
+
+    const prevBtn = document.getElementById("btn-exam-prev");
+    const nextBtn = document.getElementById("btn-exam-next");
+    prevBtn.disabled = exam.currentIdx === 0;
+    nextBtn.disabled = exam.currentIdx === total - 1;
+    document.getElementById("exam-foot-status").textContent =
+      exam.answers[exam.currentIdx] !== undefined ? "✓ Đã chọn đáp án" : "Chưa chọn đáp án";
+    renderExamNav();
+  }
+
+  function finishExam() {
+    if (exam.finished) return;
+    exam.finished = true;
+    stopExamTimer();
+
+    const total = exam.questions.length;
+    const elapsed = exam.totalSeconds - exam.remainingSeconds;
+    let right = 0;
+
+    if (!state.skillStats[exam.skill]) state.skillStats[exam.skill] = { right: 0, total: 0, bestStars: 0 };
+    const st = state.skillStats[exam.skill];
+
+    exam.questions.forEach((q, idx) => {
+      st.total += 1;
+      const chosen = exam.answers[idx];
+      if (chosen === q.answer) {
+        right += 1;
+        st.right += 1;
+        if (state.mistakes[q.id]) {
+          state.mistakes[q.id].streakRight = (state.mistakes[q.id].streakRight || 0) + 1;
+          if (state.mistakes[q.id].streakRight >= 2) delete state.mistakes[q.id];
+        }
+      } else {
+        state.mistakes[q.id] = {
+          count: ((state.mistakes[q.id] && state.mistakes[q.id].count) || 0) + 1,
+          streakRight: 0
+        };
+      }
+    });
+
+    const score10 = ((right / total) * 10).toFixed(1);
+    const starsEarned = Number(score10) >= 9 ? 5 : Number(score10) >= 7 ? 3 : Number(score10) >= 5 ? 1 : 0;
+    const xpEarned = right * 10 + (Number(score10) >= 8 ? 30 : 10);
+    state.stars += starsEarned;
+    state.xp += xpEarned;
+    state.totalRounds += 1;
+    const pct = Math.round((right / total) * 100);
+    if (starsEarned >= 5 && st.bestStars < 3) st.bestStars = 3;
+    else if (starsEarned >= 3 && st.bestStars < 2) st.bestStars = 2;
+    else if (starsEarned >= 1 && st.bestStars < 1) st.bestStars = 1;
+
+    checkStickers(pct);
+    saveState();
+    renderTopBar();
+
+    showScreen("screen-exam-result");
+    sfx.win();
+    if (Number(score10) >= 8) launchConfetti(90);
+
+    document.getElementById("exres-trophy").textContent = Number(score10) >= 9 ? "🏆" : Number(score10) >= 7 ? "🥇" : Number(score10) >= 5 ? "🎖️" : "💪";
+    document.getElementById("exres-title").textContent = `Kết quả: ${exam.title}`;
+    document.getElementById("exres-subtitle").textContent = `Đã lưu các câu sai vào Sổ tay câu sai để Sâu ôn lại dễ dàng!`;
+    document.getElementById("exres-score10").textContent = `${score10} / 10`;
+    document.getElementById("exres-grade").textContent =
+      Number(score10) >= 9 ? "🌟 Xuất sắc!"
+      : Number(score10) >= 8 ? "🎉 Giỏi!"
+      : Number(score10) >= 6.5 ? "👍 Khá tốt!"
+      : Number(score10) >= 5 ? "📚 Đạt — cố thêm nhé!"
+      : "💪 Cần ôn kỹ phần giải thích bên dưới!";
+    document.getElementById("exres-right").textContent = `${right}/${total}`;
+    document.getElementById("exres-wrong").textContent = String(total - right);
+    document.getElementById("exres-time").textContent = formatMMSS(elapsed);
+    document.getElementById("exres-xp").textContent = `+${xpEarned}`;
+
+    exam.reviewFilter = "all";
+    renderExamReviewList();
+  }
+
+  function renderExamReviewList() {
+    const listEl = document.getElementById("exres-review-list");
+    const letters = ["A", "B", "C", "D"];
+    document.querySelectorAll(".exres-filter-btn").forEach(b => {
+      b.className = `btn btn-sm exres-filter-btn ${b.dataset.filter === exam.reviewFilter ? "btn-blue" : "btn-white"}`;
+    });
+
+    const html = exam.questions.map((q, idx) => {
+      const chosen = exam.answers[idx];
+      const isRight = chosen === q.answer;
+      if (exam.reviewFilter === "wrong" && isRight) return "";
+      const order = exam.displayOrders[idx];
+      const chosenDisplay = chosen !== undefined ? order.indexOf(chosen) : -1;
+      const ansDisplay = order.indexOf(q.answer);
+      const wrongItems = order.map((origIdx, dispIdx) => {
+        if (origIdx === q.answer) return "";
+        const reason = (q.wrongReasons && q.wrongReasons[origIdx]) || "";
+        return reason ? `<div class="distractor-item">❌ <b>${letters[dispIdx]}. ${escapeHtml(q.options[origIdx])}</b>: ${reason}</div>` : "";
+      }).join("");
+      const vocabChips = (q.vocab || []).map(([en, vi]) =>
+        `<button class="vocab-chip" type="button" data-word="${escapeHtml(en)}">🔊 <span>${escapeHtml(en)}</span> <span class="vi">(${escapeHtml(vi)})</span></button>`
+      ).join("");
+
+      return `
+        <div class="review-item-card ${isRight ? "is-right" : "is-wrong"}">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+            <span class="pill ${isRight ? "pill-skill" : "pill-review"}">${isRight ? "✅ Đúng" : chosen === undefined ? "⚪ Bỏ qua" : "❌ Sai"} · Câu ${idx + 1}</span>
+            <span class="pill pill-part">${escapeHtml(q.part || "")}</span>
+          </div>
+          <div style="font-size:17px;font-weight:900;color:#16243A;line-height:1.4;margin-bottom:6px;">${escapeHtml(q.prompt || q.sentence || "")}</div>
+          <div style="font-size:14px;font-weight:700;color:var(--ink-soft);margin-bottom:8px;">
+            Bạn chọn: <strong>${chosenDisplay >= 0 ? letters[chosenDisplay] + ". " + escapeHtml(q.options[chosen]) : "(chưa chọn)"}</strong>
+            &nbsp;·&nbsp; Đáp án đúng: <strong style="color:var(--green-dark);">${letters[ansDisplay]}. ${escapeHtml(q.options[q.answer])}</strong>
+          </div>
+          <div class="exp-block exp-trans" style="margin-bottom:8px;padding:10px 12px;">
+            <div class="exp-block-label">🇻🇳 Dịch nghĩa</div>
+            <div>${escapeHtml(q.trans)}</div>
+          </div>
+          <div class="exp-block exp-why" style="margin-bottom:8px;padding:10px 12px;">
+            <div class="exp-block-label">✅ Vì sao đáp án đúng?</div>
+            <div>${q.why}</div>
+          </div>
+          <div class="exp-block exp-wrong-list" style="margin-bottom:8px;padding:10px 12px;">
+            <div class="exp-block-label">🔍 Soi từng đáp án sai</div>
+            <div class="distractor-grid">${wrongItems}</div>
+          </div>
+          <div class="exp-block exp-tip" style="margin-bottom:8px;padding:10px 12px;">
+            <div class="exp-block-label">💡 Mẹo nhớ</div>
+            <div>${q.tip}</div>
+          </div>
+          ${vocabChips ? `<div class="vocab-chips">${vocabChips}</div>` : ""}
+        </div>`;
+    }).join("");
+
+    listEl.innerHTML = html || `<div style="padding:22px;font-weight:800;color:var(--green-dark);">🌟 Xuất sắc! Bé không làm sai câu nào cả!</div>`;
+    listEl.querySelectorAll(".vocab-chip").forEach(chip => chip.addEventListener("click", () => speakText(chip.dataset.word, 0.88)));
+  }
+
+  document.getElementById("btn-exam-g5-20").addEventListener("click", () => { sfx.tap(); startExam("grade5", 20, 20); });
+  document.getElementById("btn-exam-g5-10").addEventListener("click", () => { sfx.tap(); startExam("grade5", 10, 10); });
+  document.getElementById("btn-practice-g5").addEventListener("click", () => { sfx.tap(); startRound("grade5"); });
+  document.getElementById("btn-exam-clc-20").addEventListener("click", () => { sfx.tap(); startExam("grade6_clc", 20, 25); });
+  document.getElementById("btn-exam-clc-10").addEventListener("click", () => { sfx.tap(); startExam("grade6_clc", 10, 12); });
+  document.getElementById("btn-practice-clc").addEventListener("click", () => { sfx.tap(); startRound("grade6_clc"); });
+
+  document.getElementById("btn-exam-prev").addEventListener("click", () => {
+    if (exam.currentIdx > 0) { sfx.tap(); exam.currentIdx -= 1; renderExamQuestion(); }
+  });
+  document.getElementById("btn-exam-next").addEventListener("click", () => {
+    if (exam.currentIdx < exam.questions.length - 1) { sfx.tap(); exam.currentIdx += 1; renderExamQuestion(); }
+  });
+  document.getElementById("btn-exam-flag").addEventListener("click", () => {
+    sfx.tap();
+    exam.flags[exam.currentIdx] = !exam.flags[exam.currentIdx];
+    renderExamQuestion();
+  });
+  document.getElementById("btn-exam-speak").addEventListener("click", () => {
+    const q = exam.questions[exam.currentIdx];
+    speakText(q.speakText || q.prompt || q.sentence || "", state.speechRate);
+  });
+  document.getElementById("btn-exam-pause").addEventListener("click", (e) => {
+    exam.paused = !exam.paused;
+    e.currentTarget.textContent = exam.paused ? "▶️" : "⏸️";
+    updateExamTimerUI();
+    showToast(exam.paused ? "⏸️ Đã tạm dừng đồng hồ" : "▶️ Tiếp tục làm bài!");
+  });
+  document.getElementById("btn-exam-exit").addEventListener("click", (e) => {
+    const btn = e.currentTarget;
+    if (!exam.exitArmed) {
+      exam.exitArmed = true;
+      btn.textContent = "⚠️ Chạm nữa để thoát";
+      setTimeout(() => { exam.exitArmed = false; btn.textContent = "← Thoát thi"; }, 3500);
+      return;
+    }
+    exam.exitArmed = false;
+    stopExamTimer();
+    showScreen("screen-home");
+    renderHome();
+  });
+  document.getElementById("btn-exam-submit").addEventListener("click", (e) => {
+    const btn = e.currentTarget;
+    const unanswered = exam.questions.length - Object.keys(exam.answers).length;
+    if (unanswered > 0 && !exam.submitArmed) {
+      exam.submitArmed = true;
+      btn.textContent = `⚠️ Còn ${unanswered} câu — chạm nữa để nộp`;
+      setTimeout(() => { exam.submitArmed = false; btn.textContent = "📨 Nộp bài"; }, 4000);
+      return;
+    }
+    exam.submitArmed = false;
+    finishExam();
+  });
+  document.getElementById("btn-exres-retry").addEventListener("click", () => {
+    sfx.tap();
+    const s = exam.lastSummary || { skill: "grade5", count: 20, minutes: 20 };
+    startExam(s.skill, s.count, s.minutes);
+  });
+  document.getElementById("btn-exres-home").addEventListener("click", () => {
+    sfx.tap(); showScreen("screen-home"); renderHome();
+  });
+  document.querySelectorAll(".exres-filter-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      sfx.tap(); exam.reviewFilter = btn.dataset.filter; renderExamReviewList();
+    });
+  });
 
   // Initial boot: render cached immediately, then auto-sync from server / remote feed
   renderHome();

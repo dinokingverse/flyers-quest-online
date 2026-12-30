@@ -1,5 +1,5 @@
 /* Service Worker for Flyers Quest Online (iPadOS 26.6 Offline-First PWA) */
-const CACHE_NAME = "flyers-quest-shell-v1";
+const CACHE_NAME = "flyers-quest-shell-v2";
 const SHELL_ASSETS = [
   "./",
   "./index.html",

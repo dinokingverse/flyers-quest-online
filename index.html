@@ -36,7 +36,7 @@
         <div class="stats-strip">
           <button class="sync-pill" id="btn-open-databank" type="button" title="Quản lý & cập nhật ngân hàng câu hỏi">
             <span id="sync-dot">🟢</span>
-            <span id="sync-label">72 câu · v1.0.0</span>
+            <span id="sync-label">220 câu · v2.0.0</span>
           </button>
           <div class="stat-chip stars" title="Tổng số sao">⭐ <span id="top-stars">0</span></div>
           <div class="stat-chip streak" title="Chuỗi trả lời đúng liên tiếp">🔥 <span id="top-streak">0</span></div>
@@ -109,10 +109,55 @@
 
         <div class="section-head">
           <h2 class="section-title">🗺️ 6 Hòn Đảo Luyện Thi Flyers</h2>
-          <span class="section-sub" id="total-bank-label">72 câu hỏi · Giải thích chi tiết</span>
+          <span class="section-sub" id="total-bank-label">220 câu hỏi · Flyers + Lớp 5 + Lớp 6 CLC</span>
         </div>
 
         <div class="island-grid" id="island-grid"></div>
+
+        <div class="section-head" style="margin-top:24px;">
+          <h2 class="section-title">🎯 Phòng Thi Thử Chuẩn Đề (Chấm thang điểm 10)</h2>
+          <span class="section-sub">Lớp 5 CT mới (2018) &amp; Vào lớp 6 CLC</span>
+        </div>
+
+        <div class="exam-hall-grid">
+          <div class="exam-card grade5">
+            <div class="exam-card-head">
+              <div class="exam-badge-icon">📘</div>
+              <span class="exam-tag">GDPT 2018 · Global Success 5</span>
+            </div>
+            <h3>Thi thử Tiếng Anh Lớp 5 (Chương trình mới)</h3>
+            <p>Bám sát chương trình mới nhất: Ngữ âm, trọng âm, nghề nghiệp, sức khỏe, chỉ đường, so sánh, đọc hiểu &amp; lễ hội Việt Nam.</p>
+            <div class="exam-meta">
+              <span id="g5-bank-meta">📚 40 câu</span>
+              <span>⏱️ Có đồng hồ bấm giờ</span>
+              <span>📊 Chữa chi tiết từng câu</span>
+            </div>
+            <div class="exam-btn-row">
+              <button class="btn btn-blue btn-sm" id="btn-exam-g5-20" type="button">📝 Đề chuẩn 20 câu (20 phút)</button>
+              <button class="btn btn-white btn-sm" id="btn-exam-g5-10" type="button">⚡ Nhanh 10 câu</button>
+              <button class="btn btn-white btn-sm" id="btn-practice-g5" type="button">💡 Luyện xem giải thích</button>
+            </div>
+          </div>
+
+          <div class="exam-card clc">
+            <div class="exam-card-head">
+              <div class="exam-badge-icon">🎓</div>
+              <span class="exam-tag">Cầu Giấy · NTT · Ams · Archimedes · TĐN</span>
+            </div>
+            <h3>Thi thử vào Lớp 6 Trường Chất Lượng Cao</h3>
+            <p>Câu hỏi phân hóa A2+ / B1: Đuôi -ed/-s, âm câm, trọng âm, phrasal verbs, tìm lỗi sai, viết lại câu, bị động, biển báo, khoa học &amp; logic.</p>
+            <div class="exam-meta">
+              <span id="clc-bank-meta">📚 40 câu</span>
+              <span>⏱️ Có đồng hồ bấm giờ</span>
+              <span>🚩 Đánh dấu câu khó</span>
+            </div>
+            <div class="exam-btn-row">
+              <button class="btn btn-plum btn-sm" id="btn-exam-clc-20" type="button">📝 Đề CLC 20 câu (25 phút)</button>
+              <button class="btn btn-white btn-sm" id="btn-exam-clc-10" type="button">⚡ Nhanh 10 câu</button>
+              <button class="btn btn-white btn-sm" id="btn-practice-clc" type="button">💡 Luyện xem giải thích</button>
+            </div>
+          </div>
+        </div>
 
         <div class="bottom-shelf">
           <div class="shelf-card">
@@ -192,6 +237,87 @@
         </div>
       </section>
 
+      <!-- ================= TIMED MOCK EXAM SCREEN ================= -->
+      <section id="screen-exam" class="screen">
+        <div class="exam-topbar">
+          <button class="btn btn-white btn-sm" id="btn-exam-exit" type="button">← Thoát thi</button>
+          <strong style="font-size:16px;font-weight:900;color:#16243A;" id="exam-title">Đề thi thử</strong>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <div class="timer-pill" id="exam-timer">⏱️ 20:00</div>
+            <button class="btn btn-white btn-sm" id="btn-exam-pause" type="button">⏸️</button>
+            <button class="btn btn-green btn-sm" id="btn-exam-submit" type="button">📨 Nộp bài</button>
+          </div>
+        </div>
+
+        <div class="exam-nav-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;font-weight:800;color:var(--ink-soft);">
+            <span>📋 Phiếu trả lời — <span id="exam-answered-count">0/20</span> câu đã chọn</span>
+            <span>Chạm số câu để chuyển nhanh · 🚩 = xem lại</span>
+          </div>
+          <div class="exam-nav-grid" id="exam-nav-grid"></div>
+        </div>
+
+        <div class="question-card">
+          <div class="q-meta-row">
+            <div class="q-badges">
+              <span class="pill pill-skill" id="exam-q-num-pill">Câu 1</span>
+              <span class="pill pill-part" id="exam-q-part-pill">Lớp 5</span>
+            </div>
+            <div class="q-actions-right">
+              <button class="btn btn-white btn-sm" id="btn-exam-flag" type="button">🚩 Đánh dấu</button>
+              <button class="btn btn-white btn-sm" id="btn-exam-speak" type="button">🔊 Nghe</button>
+            </div>
+          </div>
+
+          <div class="q-prompt">
+            <p class="q-main-text" id="exam-q-text"></p>
+          </div>
+
+          <div class="options-grid" id="exam-options-grid"></div>
+
+          <div class="exam-footer-nav">
+            <button class="btn btn-white btn-sm" id="btn-exam-prev" type="button">‹ Câu trước</button>
+            <span style="font-size:13px;font-weight:800;color:var(--muted);" id="exam-foot-status">Chưa chọn đáp án</span>
+            <button class="btn btn-blue btn-sm" id="btn-exam-next" type="button">Câu tiếp ›</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= EXAM RESULT & FULL REVIEW SCREEN ================= -->
+      <section id="screen-exam-result" class="screen">
+        <div class="result-card" style="max-width:900px;">
+          <div class="result-trophy" id="exres-trophy">🏆</div>
+          <h2 style="margin:0;font-size:28px;font-weight:900;color:#16243A;" id="exres-title">Kết quả bài thi thử</h2>
+          <p style="margin:6px 0 0;font-size:15px;font-weight:700;color:var(--ink-soft);" id="exres-subtitle"></p>
+
+          <div class="score10-hero">
+            <div class="score10-num" id="exres-score10">9.0 / 10</div>
+            <div class="score10-grade" id="exres-grade">🌟 Xuất sắc!</div>
+          </div>
+
+          <div class="result-metrics" style="grid-template-columns:repeat(4,minmax(0,1fr));">
+            <div class="metric-box"><div class="metric-val" id="exres-right">18/20</div><div class="metric-lbl">Số câu đúng</div></div>
+            <div class="metric-box"><div class="metric-val" id="exres-wrong">2</div><div class="metric-lbl">Sai / Bỏ qua</div></div>
+            <div class="metric-box"><div class="metric-val" id="exres-time">12:30</div><div class="metric-lbl">Thời gian làm</div></div>
+            <div class="metric-box"><div class="metric-val" id="exres-xp">+180</div><div class="metric-lbl">XP nhận được</div></div>
+          </div>
+
+          <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:14px;">
+            <button class="btn btn-green" id="btn-exres-retry" type="button">🔄 Làm đề mới khác</button>
+            <button class="btn btn-white" id="btn-exres-home" type="button">🗺️ Về trang chủ</button>
+          </div>
+
+          <div class="review-filter-bar">
+            <h3 style="margin:0;font-size:19px;font-weight:900;color:#16243A;">📝 Chữa đề chi tiết từng câu</h3>
+            <div style="display:flex;gap:8px;">
+              <button class="btn btn-blue btn-sm exres-filter-btn" data-filter="all" type="button">Tất cả</button>
+              <button class="btn btn-white btn-sm exres-filter-btn" data-filter="wrong" type="button">❌ Chỉ câu sai / bỏ qua</button>
+            </div>
+          </div>
+          <div id="exres-review-list"></div>
+        </div>
+      </section>
+
       <!-- ================= RESULT SCREEN ================= -->
       <section id="screen-result" class="screen">
         <div class="result-card">
@@ -239,7 +365,7 @@
           <button class="db-tab active" data-dbtab="sync" type="button">🔄 Auto-Update &amp; Nguồn</button>
           <button class="db-tab" data-dbtab="import" type="button">📁 Nhập / Xuất File</button>
           <button class="db-tab" data-dbtab="add" type="button">✍️ Thêm câu mới</button>
-          <button class="db-tab" data-dbtab="browse" type="button">📚 Duyệt câu hỏi (<span id="db-total-count">72</span>)</button>
+          <button class="db-tab" data-dbtab="browse" type="button">📚 Duyệt câu hỏi (<span id="db-total-count">220</span>)</button>
         </div>
 
         <!-- TAB 1: AUTO UPDATE -->
@@ -249,7 +375,7 @@
               <div>
                 <h4>Trạng thái đồng bộ hiện tại</h4>
                 <div style="font-size:14px;font-weight:700;color:var(--ink-soft);" id="db-status-detail">
-                  Phiên bản: v1.0.0 · 72 câu hỏi
+                  Phiên bản: v2.0.0 · 220 câu hỏi
                 </div>
               </div>
               <button class="btn btn-blue btn-sm" id="btn-sync-now" type="button">🔄 Kiểm tra &amp; Cập nhật ngay</button>
@@ -332,7 +458,7 @@
             <div style="display:flex;gap:10px;flex-wrap:wrap;">
               <button class="btn btn-blue btn-sm" id="btn-export-json" type="button">💾 Tải questions.json (cập nhật GitHub)</button>
               <button class="btn btn-sun btn-sm" id="btn-export-csv-template" type="button">📄 Tải mẫu CSV (Google Sheets)</button>
-              <button class="btn btn-white btn-sm" id="btn-restore-factory" type="button" style="color:var(--coral-dark);border-color:#F7C2C2;">↩️ Khôi phục 72 câu gốc</button>
+              <button class="btn btn-white btn-sm" id="btn-restore-factory" type="button" style="color:var(--coral-dark);border-color:#F7C2C2;">↩️ Khôi phục 220 câu gốc</button>
             </div>
           </div>
         </div>
@@ -353,6 +479,8 @@
                   <option value="grammar">📝 Ngữ pháp (R&amp;W Parts 4–5)</option>
                   <option value="listening">🎧 Nghe hiểu (Listening 1–4)</option>
                   <option value="reading">🧩 Đọc hiểu (R&amp;W Part 5)</option>
+                  <option value="grade5">📘 Tiếng Anh Lớp 5 (CT mới 2018)</option>
+                  <option value="grade6_clc">🎓 Thi vào Lớp 6 Trường CLC</option>
                 </select>
               </div>
               <div>
@@ -427,6 +555,8 @@
               <option value="listening">🎧 Nghe hiểu</option>
               <option value="builder">🔤 Ghép câu</option>
               <option value="reading">🧩 Đọc hiểu</option>
+              <option value="grade5">📘 Lớp 5 (CT mới)</option>
+              <option value="grade6_clc">🎓 Vào lớp 6 CLC</option>
             </select>
           </div>
           <div id="db-browse-list" style="max-height:420px;overflow-y:auto;"></div>
